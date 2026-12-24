@@ -1,16 +1,16 @@
-# 力学超材料（拉胀/五模）、断裂、压痕与粘弹性（共 147 项）
+# Mechanics, Metamaterials, Fracture & Indentation (147 studies)
 
-Auxetics, pentamodes, elastic-conductivity tradeoffs, fracture/cracks, indentation, flexoelectricity & viscoelasticity · [返回合集总览](../README.md) · [查看研究线谱系](research-lines.md)
+力学超材料（拉胀/五模）、断裂、压痕与粘弹性 · [Hub Home (EN)](../README.md) · [中文总览](../README.zh.md) · [Branch Lineage](research-lines.md)
 
-## 入门推荐（中文导读）
+## Selected Starter Guides / 入门导读
 
-- [**`conductivity-matched-elastic-shear`**](../studies/conductivity-matched-elastic-shear/README.md)：即使电导率、固相体积与壁面积全部精确匹配，三维弹性剪切模量仍可显著分离。
-- [**`auxetic-six-spatial-readings`**](../studies/auxetic-six-spatial-readings/README.md)：在三维均匀线弹性模型中，按指定的 6 组方向测量同一样品的泊松比，每组的加载方向与横向测量方向垂直。若每个读数都不超过 −1 + δ，且正数 δ 足够小，则所有方向的泊松比都接近 −1。
-- [**`auxetic-five-mixed-loads`**](../studies/auxetic-five-mixed-loads/README.md)：用 5 组混合应力加载认证三维拉胀的精确权衡代价（误差阶损失平方根）。
+- [**`conductivity-matched-elastic-shear`**](../studies/conductivity-matched-elastic-shear/README.md): Shows that matching conductivity, solid volume fraction, and wall area still leaves 3D elastic shear modulus separated.<br>即使电导率、固相体积与壁面积全部精确匹配，三维弹性剪切模量仍可显著分离。
+- [**`auxetic-six-spatial-readings`**](../studies/auxetic-six-spatial-readings/README.md): In a 3D homogeneous linear elastic medium, measuring Poisson's ratio along six prescribed orthogonal load/transverse direction pairs with every reading ≤ −1 + δ (for sufficiently small δ > 0) forces all directional Poisson's ratios close to −1.<br>在三维均匀线弹性模型中，按指定的 6 组方向测量同一样品的泊松比，每组的加载方向与横向测量方向垂直。若每个读数都不超过 −1 + δ，且正数 δ 足够小，则所有方向的泊松比都接近 −1。
+- [**`auxetic-five-mixed-loads`**](../studies/auxetic-five-mixed-loads/README.md): Quantifies the sharp tradeoff when certifying 3D auxetic behavior from five mixed-stress loads (losing a square-root factor in error scaling).<br>用 5 组混合应力加载认证三维拉胀的精确权衡代价（误差阶损失平方根）。
 
-## 全部专题清单
+## All Studies
 
-| 专题目录 | 标题 | 代码 / 证明 | 源分支 | 日期 |
+| Study | Title | Artifacts | Source Branch | Date |
 | :--- | :--- | :--- | :--- | :--- |
 | [`indentation-shear-onset-depth`](../studies/indentation-shear-onset-depth/README.md) | A high-wavenumber compliance defect locates the first shear-grading depth | Python | `graded-indentation-readout-20261220` | 2026-12-21 |
 | [`indentation-shear-grade-defect`](../studies/indentation-shear-grade-defect/README.md) | A nonnegative static compliance defect detects shear grading without knowing compressibility | Python | `graded-indentation-readout-20261220` | 2026-12-21 |

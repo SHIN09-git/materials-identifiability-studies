@@ -1,16 +1,16 @@
-# 电池、电化学阻抗（MIEC/PITT/DVA/DRT）与隔膜/电解液（共 105 项）
+# Electrochemistry, Batteries, Impedance & Separators (105 studies)
 
-MIEC impedance, PITT/DVA, cycling pressure, separators, electrolytes, microkinetics & DRT bands · [返回合集总览](../README.md) · [查看研究线谱系](research-lines.md)
+电池、电化学阻抗（MIEC/PITT/DVA/DRT）与隔膜/电解液 · [Hub Home (EN)](../README.md) · [中文总览](../README.zh.md) · [Branch Lineage](research-lines.md)
 
-## 入门推荐（中文导读）
+## Selected Starter Guides / 入门导读
 
-- [**`pitt-polydisperse-identifiability`**](../studies/pitt-polydisperse-identifiability/README.md)：球形颗粒粒径分布变化时，PITT 瞬态电流究竟能唯一确定哪些参数。
-- [**`pitt-published-graphite-size-replay`**](../studies/pitt-published-graphite-size-replay/README.md)：将公开的石墨粒径分布代入理想球形扩散模型，模拟 PITT 响应。用单一粒径拟合同一条模拟曲线时，早期估得的扩散系数约为长时间尾段估值的 11.81 倍。
-- [**`drt-band-identifiability`**](../studies/drt-band-identifiability/README.md)：弛豫时间低于指定阈值的部分贡献了多少极化电阻？在总极化电阻已知、弛豫谱非负的条件下，研究有限个频率的阻抗测量能将这一占比限定在多窄的范围内。
+- [**`pitt-polydisperse-identifiability`**](../studies/pitt-polydisperse-identifiability/README.md): Identifies what parameters a spherical PITT transient determines when particle sizes vary.<br>球形颗粒粒径分布变化时，PITT 瞬态电流究竟能唯一确定哪些参数。
+- [**`pitt-published-graphite-size-replay`**](../studies/pitt-published-graphite-size-replay/README.md): Substitutes a published graphite particle-size distribution into an ideal spherical diffusion PITT model; fitting that simulated curve with a single particle size gives an early-time diffusivity estimate ~11.81× the long-time tail estimate.<br>将公开的石墨粒径分布代入理想球形扩散模型，模拟 PITT 响应。用单一粒径拟合同一条模拟曲线时，早期估得的扩散系数约为长时间尾段估值的 11.81 倍。
+- [**`drt-band-identifiability`**](../studies/drt-band-identifiability/README.md): With known total polarization resistance and a nonnegative relaxation spectrum, bounds how tightly finite-frequency impedance measurements constrain the polarization-resistance share below a relaxation-time threshold.<br>弛豫时间低于指定阈值的部分贡献了多少极化电阻？在总极化电阻已知、弛豫谱非负的条件下，研究有限个频率的阻抗测量能将这一占比限定在多窄的范围内。
 
-## 全部专题清单
+## All Studies
 
-| 专题目录 | 标题 | 代码 / 证明 | 源分支 | 日期 |
+| Study | Title | Artifacts | Source Branch | Date |
 | :--- | :--- | :--- | :--- | :--- |
 | [`stack-pressure-weighted-spectrum-reweighting`](../studies/stack-pressure-weighted-spectrum-reweighting/README.md) | The physical relaxation measure is stable in the correct weighted metric without upper support | Python | `cycling-pressure-waveform-20261220` | 2026-12-21 |
 | [`stack-pressure-variable-frequency-spectrum-resolution`](../studies/stack-pressure-variable-frequency-spectrum-resolution/README.md) | Choosing a calibration frequency band removes the extra integer-grid log-log penalty | Python | `cycling-pressure-waveform-20261220` | 2026-12-21 |
@@ -113,7 +113,7 @@ MIEC impedance, PITT/DVA, cycling pressure, separators, electrolytes, microkinet
 | [`electrode-rail-band-instability`](../studies/electrode-rail-band-instability/README.md) | A second electrode terminal makes depth unique, not stable over a finite band | Python | `electrode-rail-depth-identifiability-20261220` | 2026-12-20 |
 | [`electrode-layered-counterflow-finite`](../studies/electrode-layered-counterflow-finite/README.md) | Finite counterflow calibration for an unknown layered shunt | Python | `electrode-rail-depth-identifiability-20261220` | 2026-12-20 |
 | [`electrode-counterflow-shunt-gauge`](../studies/electrode-counterflow-shunt-gauge/README.md) | Counterflow identifies the shunt in resistance depth, not in physical depth | Python | `electrode-rail-depth-identifiability-20261220` | 2026-12-20 |
-| [`drt-band-identifiability`](../studies/drt-band-identifiability/README.md) | How much of an impedance spectrum belongs to one relaxation band? | 文档 | `drt-band-identifiability-20261219` | 2026-12-20 |
-| [`drt-asymmetric-two-frequency`](../studies/drt-asymmetric-two-frequency/README.md) | Stage 02 — logarithmically symmetric two-frequency rules are suboptimal | 文档 | `drt-band-identifiability-20261219` | 2026-12-20 |
+| [`drt-band-identifiability`](../studies/drt-band-identifiability/README.md) | How much of an impedance spectrum belongs to one relaxation band? | Docs | `drt-band-identifiability-20261219` | 2026-12-20 |
+| [`drt-asymmetric-two-frequency`](../studies/drt-asymmetric-two-frequency/README.md) | Stage 02 — logarithmically symmetric two-frequency rules are suboptimal | Docs | `drt-band-identifiability-20261219` | 2026-12-20 |
 | [`carrier-selective-miec-resistance-intervention`](../studies/carrier-selective-miec-resistance-intervention/README.md) | A calibrated carrier-selective resistance breaks the mixed-conductor ambiguity | Python | `miec-contact-identifiability-20261220` | 2026-12-20 |
 | [`asymmetric-miec-isospectral-compensation`](../studies/asymmetric-miec-isospectral-compensation/README.md) | Asymmetric mixed-conductor contacts: a compensating isospectral family | Python | `miec-contact-identifiability-20261220` | 2026-12-20 |

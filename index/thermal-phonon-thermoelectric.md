@@ -1,16 +1,16 @@
-# 热输运、声子平均自由程、热电与谱反演（共 98 项）
+# Thermal Transport, Phonon MFP, Thermoelectrics & Spectral Inverse (98 studies)
 
-Thermal waves/phase, phonon MFP, thermoelectric Seebeck reversal, thermal desorption & Matsubara continuation · [返回合集总览](../README.md) · [查看研究线谱系](research-lines.md)
+热输运、声子平均自由程、热电与谱反演 · [Hub Home (EN)](../README.md) · [中文总览](../README.zh.md) · [Branch Lineage](research-lines.md)
 
-## 入门推荐（中文导读）
+## Selected Starter Guides / 入门导读
 
-- [**`phonon-mfp-accumulation-rates`**](../studies/phonon-mfp-accumulation-rates/README.md)：在密度先验下导出声子平均自由程（MFP）累积曲线反演的精确噪声极限律。
-- [**`isotropic-seebeck-reversal`**](../studies/isotropic-seebeck-reversal/README.md)：证明 2D/3D 各向同性复合材料的纵向 Seebeck 符号反转及最优指数尺度。
-- [**`cattaneo-volume-phase-only-test`**](../studies/cattaneo-volume-phase-only-test/README.md)：证明仅需 3 次纯相位读数即可在匹配体模态下检测 Cattaneo 热记忆效应。
+- [**`phonon-mfp-accumulation-rates`**](../studies/phonon-mfp-accumulation-rates/README.md): Derives a sharp noise rate law for recovering the phonon mean-free-path accumulation curve under a density prior.<br>在密度先验下导出声子平均自由程（MFP）累积曲线反演的精确噪声极限律。
+- [**`isotropic-seebeck-reversal`**](../studies/isotropic-seebeck-reversal/README.md): Proves isotropic longitudinal Seebeck sign reversal in 2D and 3D composites with the optimal exponential contrast scale.<br>证明 2D/3D 各向同性复合材料的纵向 Seebeck 符号反转及最优指数尺度。
+- [**`cattaneo-volume-phase-only-test`**](../studies/cattaneo-volume-phase-only-test/README.md): Shows three phase-only readings detect Cattaneo thermal memory in a matched volume eigenmode.<br>证明仅需 3 次纯相位读数即可在匹配体模态下检测 Cattaneo 热记忆效应。
 
-## 全部专题清单
+## All Studies
 
-| 专题目录 | 标题 | 代码 / 证明 | 源分支 | 日期 |
+| Study | Title | Artifacts | Source Branch | Date |
 | :--- | :--- | :--- | :--- | :--- |
 | [`volumetric-thermal-shear-inverse`](../studies/volumetric-thermal-shear-inverse/README.md) | Exact identifiability and sharp finite-window resolution of depth-dependent thermal shear | Python | `patterned-thermal-face-20261220` | 2026-12-21 |
 | [`thermal-shear-harmonic-bandwidth`](../studies/thermal-shear-harmonic-bandwidth/README.md) | Harmonic bandwidth versus recoverable thermal-shear depth | Python | `patterned-thermal-face-20261220` | 2026-12-21 |

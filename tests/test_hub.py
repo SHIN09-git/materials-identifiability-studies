@@ -121,15 +121,20 @@ class TestHubIntegrity(unittest.TestCase):
             _link_or_copy_dir(ROOT / "studies", dst / "studies")
             shutil.copytree(ROOT / "data", dst / "data")
             shutil.copy2(ROOT / "README.md", dst / "README.md")
+            shutil.copy2(ROOT / "README.zh.md", dst / "README.zh.md")
 
             out1 = rebuild_index.rebuild(root=dst)
-            readme1 = (dst / "README.md").read_text(encoding="utf-8")
+            readme_en1 = (dst / "README.md").read_text(encoding="utf-8")
+            readme_zh1 = (dst / "README.zh.md").read_text(encoding="utf-8")
             json1 = (dst / "index" / "studies.json").read_text(encoding="utf-8")
 
             out2 = rebuild_index.rebuild(root=dst)
             self.assertEqual(out1, out2)
-            self.assertEqual(readme1, (dst / "README.md").read_text(encoding="utf-8"))
+            self.assertEqual(readme_en1, (dst / "README.md").read_text(encoding="utf-8"))
+            self.assertEqual(readme_zh1, (dst / "README.zh.md").read_text(encoding="utf-8"))
             self.assertEqual(json1, (dst / "index" / "studies.json").read_text(encoding="utf-8"))
+            self.assertIn("[中文版 / Chinese](README.zh.md)", readme_en1)
+            self.assertIn("[English](README.md)", readme_zh1)
 
 
 if __name__ == "__main__":

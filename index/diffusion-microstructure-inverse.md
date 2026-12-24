@@ -1,16 +1,16 @@
-# 扩散、晶界、Arrhenius、微结构 CT 与深度反演（共 307 项）
+# Diffusion, Grain Boundaries, Arrhenius & Microstructure Inverse (307 studies)
 
-Diffusion, grain boundaries, Arrhenius kinetics, CT interfaces, texture/Winterbottom & depth inversion · [返回合集总览](../README.md) · [查看研究线谱系](research-lines.md)
+扩散、晶界、Arrhenius、微结构 CT 与深度反演 · [Hub Home (EN)](../README.md) · [中文总览](../README.zh.md) · [Branch Lineage](research-lines.md)
 
-## 入门推荐（中文导读）
+## Selected Starter Guides / 入门导读
 
-- [**`arrhenius-isotropic-high-contrast-sharp`**](../studies/arrhenius-isotropic-high-contrast-sharp/README.md)：固定锚点电导率下，高反差各向同性陶瓷表观 Arrhenius 激活能的精确不可辨识界。
-- [**`ct-thermal-step-unknown-interface-offset`**](../studies/ct-thermal-step-unknown-interface-offset/README.md)：在平直界面完全传热、温度阶跃非零的理想模型中，已知界面法向及各测点分属哪一侧。在同一已知时刻，一侧测 4 点，另一侧测 2 点，即可确定界面沿法向的位置。
-- [**`grain-boundary-junction-continuum-certificates`**](../studies/grain-boundary-junction-continuum-certificates/README.md)：给出晶界三叉结体相-对数交叉效应的严格连续介质计算证书。
+- [**`arrhenius-isotropic-high-contrast-sharp`**](../studies/arrhenius-isotropic-high-contrast-sharp/README.md): Establishes sharp high-contrast apparent Arrhenius activation-energy ambiguity for isotropic ceramics at a fixed conductivity anchor.<br>固定锚点电导率下，高反差各向同性陶瓷表观 Arrhenius 激活能的精确不可辨识界。
+- [**`ct-thermal-step-unknown-interface-offset`**](../studies/ct-thermal-step-unknown-interface-offset/README.md): In an ideal perfectly conducting planar interface model with nonzero temperature jump, known normal, and known side assignment, measuring 4 points on one side and 2 on the other at one known time determines the normal interface position.<br>在平直界面完全传热、温度阶跃非零的理想模型中，已知界面法向及各测点分属哪一侧。在同一已知时刻，一侧测 4 点，另一侧测 2 点，即可确定界面沿法向的位置。
+- [**`grain-boundary-junction-continuum-certificates`**](../studies/grain-boundary-junction-continuum-certificates/README.md): Provides certified continuum examples for the bulk-logarithmic triple-junction crossover in grain-boundary transport.<br>给出晶界三叉结体相-对数交叉效应的严格连续介质计算证书。
 
-## 全部专题清单
+## All Studies
 
-| 专题目录 | 标题 | 代码 / 证明 | 源分支 | 日期 |
+| Study | Title | Artifacts | Source Branch | Date |
 | :--- | :--- | :--- | :--- | :--- |
 | [`winterbottom-topview-silhouette-inverse`](../studies/winterbottom-topview-silhouette-inverse/README.md) | Top-view silhouettes of truncated Wulff bodies recover shape and calibrate the cut | Python | `winterbottom-inverse-20261220` | 2026-12-21 |
 | [`winterbottom-silhouette-sharp-view-rate`](../studies/winterbottom-silhouette-sharp-view-rate/README.md) | Sharp finite-view rates for registered Winterbottom silhouettes | Python | `winterbottom-inverse-20261220` | 2026-12-21 |
@@ -249,8 +249,8 @@ Diffusion, grain boundaries, Arrhenius kinetics, CT interfaces, texture/Winterbo
 | [`arrhenius-exact-two-phase-extrapolation`](../studies/arrhenius-exact-two-phase-extrapolation/README.md) | Exact two-phase temperature prediction from volume fraction and one conductivity anchor | Python | `arrhenius-transport-geometry-20261220` | 2026-12-21 |
 | [`two-face-electrical-layer-identifiability`](../studies/two-face-electrical-layer-identifiability/README.md) | Exactly what two-face electrical admittance can identify in a finite anisotropic stack | Python | `surface-admittance-depth-20261219` | 2026-12-20 |
 | [`three-phase-hall-exponential`](../studies/three-phase-hall-exponential/README.md) | Weak-contrast Hall sign reversal with three phases: sharp exponential scale | Python | `hall-weak-contrast-20261220` | 2026-12-20 |
-| [`surface-strip-readout`](../studies/surface-strip-readout/README.md) | Recovering a spatial admittance mode from alternating current strips | 文档 | `stratified-three-band-registration-20261219` | 2026-12-20 |
-| [`surface-admittance-depth`](../studies/surface-admittance-depth/README.md) | Can surface electrical measurements determine a contact layer's physical thickness? | 文档 | `stratified-three-band-registration-20261219` | 2026-12-20 |
+| [`surface-strip-readout`](../studies/surface-strip-readout/README.md) | Recovering a spatial admittance mode from alternating current strips | Docs | `stratified-three-band-registration-20261219` | 2026-12-20 |
+| [`surface-admittance-depth`](../studies/surface-admittance-depth/README.md) | Can surface electrical measurements determine a contact layer's physical thickness? | Docs | `stratified-three-band-registration-20261219` | 2026-12-20 |
 | [`stratified-three-band-registration`](../studies/stratified-three-band-registration/README.md) | Three temporal Laplace bands identify a stratified electrical layer; two do not | Python | `stratified-three-band-registration-20261219` | 2026-12-20 |
 | [`stratified-depth-log-instability`](../studies/stratified-depth-log-instability/README.md) | Logarithmic obstruction to stable depth recovery from complete spatial spectra | Python | `stratified-depth-log-instability-20261219` | 2026-12-20 |
 | [`sparse-hall-activity-budget`](../studies/sparse-hall-activity-budget/README.md) | Hall reversal with a separate budget on active material | Python | `hall-weak-contrast-20261220` | 2026-12-20 |
