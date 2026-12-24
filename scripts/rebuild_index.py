@@ -1,0 +1,294 @@
+#!/usr/bin/env python3
+"""Rebuild index/studies.json, subfield markdown catalogs, research-lines.md, and README summary.
+
+Uses Python 3.10+ standard library only. Deterministic and idempotent.
+"""
+
+from __future__ import annotations
+
+import json
+import re
+import sys
+from collections import defaultdict
+from pathlib import Path
+from typing import Any
+
+ROOT = Path(__file__).resolve().parent.parent
+
+SUBFIELD_META: dict[str, tuple[str, str]] = {
+    "diffusion-microstructure-inverse": (
+        "扩散、晶界、Arrhenius、微结构 CT 与深度反演",
+        "Diffusion, grain boundaries, Arrhenius kinetics, CT interfaces, texture/Winterbottom & depth inversion",
+    ),
+    "mechanics-metamaterials-fracture": (
+        "力学超材料（拉胀/五模）、断裂、压痕与粘弹性",
+        "Auxetics, pentamodes, elastic-conductivity tradeoffs, fracture/cracks, indentation, flexoelectricity & viscoelasticity",
+    ),
+    "electrochemistry-batteries": (
+        "电池、电化学阻抗（MIEC/PITT/DVA/DRT）与隔膜/电解液",
+        "MIEC impedance, PITT/DVA, cycling pressure, separators, electrolytes, microkinetics & DRT bands",
+    ),
+    "porous-stokes-knudsen": (
+        "多孔介质、Stokes 渗透率、TPMS 与 Knudsen 气体输运",
+        "Periodic Stokes permeability, Gyroid/Schwarz TPMS, scaffolds, Brinkman & Knudsen transport",
+    ),
+    "thermal-phonon-thermoelectric": (
+        "热输运、声子平均自由程、热电与谱反演",
+        "Thermal waves/phase, phonon MFP, thermoelectric Seebeck reversal, thermal desorption & Matsubara continuation",
+    ),
+}
+
+SUBFIELD_ORDER = list(SUBFIELD_META.keys())
+
+
+def _parse_simple_yaml(text: str) -> dict[str, Any]:
+    out: dict[str, Any] = {}
+    cur_list: str | None = None
+    for raw in text.splitlines():
+        line = raw.split("#", 1)[0].rstrip() if not re.search(r"['\"].*#", raw) else raw.rstrip()
+        if not line.strip():
+            continue
+        if re.match(r"^\s*-\s+", line) and cur_list:
+            out[cur_list].append(re.sub(r"^\s*-\s+", "", line, count=1).strip().strip("\"'"))
+            continue
+        if ":" not in line:
+            continue
+        k, v = line.split(":", 1)
+        k = k.strip()
+        v = v.strip()
+        if v == "":
+            out[k] = []
+            cur_list = k
+        elif v.startswith("[") and v.endswith("]"):
+            inner = v[1:-1].strip()
+            out[k] = [x.strip().strip("\"'") for x in inner.split(",") if x.strip()] if inner else []
+            cur_list = None
+        elif v.lower() in {"true", "false"}:
+            out[k] = v.lower() == "true"
+            cur_list = None
+        else:
+            out[k] = v.strip("\"'")
+            cur_list = None
+    return out
+
+
+def _infer_subfield(slug: str) -> str:
+    n = slug.lower()
+    if any(k in n for k in ("stokes", "tpms", "gyroid", "schwarz", "scaffold", "knudsen", "brinkman", "nmr-pore", "wall-slip", "membrane")):
+        return "porous-stokes-knudsen"
+    if any(k in n for k in ("separator", "chemoelastic", "cycling", "dva", "electrode", "electrolyte", "miec", "pitt", "microkinetic", "drt")):
+        return "electrochemistry-batteries"
+    if any(k in n for k in ("auxetic", "bulk-shear", "elastic-shear", "cohesive", "eigenstrain", "fiber", "flexoelectric", "fracture", "indentation", "pentamode", "crack", "viscoelastic", "biot")):
+        return "mechanics-metamaterials-fracture"
+    if any(k in n for k in ("thermal", "thermoelectric", "phonon", "electrothermal", "matsubara", "cattaneo", "seebeck")):
+        return "thermal-phonon-thermoelectric"
+    return "diffusion-microstructure-inverse"
+
+
+def _extract_heading(readme_path: Path, fallback: str) -> str:
+    if not readme_path.exists():
+        return fallback
+    for line in readme_path.read_text(encoding="utf-8", errors="replace").splitlines():
+        s = line.strip()
+        if s.startswith("#"):
+            return s.lstrip("#").strip() or fallback
+    return fallback
+
+
+def _detect_artifacts(study_dir: Path) -> list[str]:
+    exts = {p.suffix.lower() for p in study_dir.rglob("*") if p.is_file()}
+    tags: list[str] = []
+    if ".lean" in exts:
+        tags.append("lean4")
+    if ".cpp" in exts or ".cc" in exts or ".c" in exts:
+        tags.append("cpp")
+    if ".py" in exts:
+        tags.append("python")
+    return tags
+
+
+def replace_marker(text: str, name: str, replacement: str) -> str:
+    start_tag = f"<!-- AUTO-{name}:START -->"
+    end_tag = f"<!-- AUTO-{name}:END -->"
+    pat = re.compile(rf"({re.escape(start_tag)})(.*?)({re.escape(end_tag)})", re.DOTALL)
+    if not pat.search(text):
+        raise ValueError(f"Missing marker {start_tag} in README.md")
+    return pat.sub(rf"\1\n{replacement}\n\3", text, count=1)
+
+
+def rebuild(root: Path = ROOT) -> dict[str, Any]:
+    studies_dir = root / "studies"
+    index_dir = root / "index"
+    index_dir.mkdir(parents=True, exist_ok=True)
+    prov_path = root / "data" / "provenance.json"
+    prov = json.loads(prov_path.read_text(encoding="utf-8")) if prov_path.exists() else {"studies": {}, "branches": {}}
+    prov_studies: dict[str, Any] = prov.get("studies", {})
+    prov_branches: dict[str, Any] = prov.get("branches", {})
+
+    records: list[dict[str, Any]] = []
+    for entry in sorted(studies_dir.iterdir(), key=lambda p: p.name):
+        if not entry.is_dir() or entry.name.startswith("."):
+            continue
+        slug = entry.name
+        pmeta = prov_studies.get(slug, {})
+        custom_yml = entry / "STUDY.yml"
+        custom = _parse_simple_yaml(custom_yml.read_text(encoding="utf-8")) if custom_yml.exists() else {}
+
+        readme = entry / "README.md"
+        heading = _extract_heading(readme, slug)
+        artifacts = _detect_artifacts(entry)
+        subfield = custom.get("subfield") or pmeta.get("subfield") or _infer_subfield(slug)
+
+        rec: dict[str, Any] = {
+            "id": custom.get("id") or f"mis-{slug}",
+            "slug": slug,
+            "path": f"studies/{slug}",
+            "title": custom.get("title_zh") or heading,
+            "title_en": custom.get("title_en") or heading,
+            "subfield": subfield,
+            "date": custom.get("date") or pmeta.get("date") or "",
+            "artifacts": artifacts,
+            "promoted": bool(custom.get("promoted", False)),
+            "summary_zh": custom.get("summary_zh") or heading,
+            "source_repo": pmeta.get("source_repo"),
+            "primary_branch": pmeta.get("primary_branch"),
+            "leaf_branches": pmeta.get("leaf_branches", []),
+            "source_commit": pmeta.get("source_commit"),
+            "tree_sha": pmeta.get("tree_sha"),
+        }
+        if custom.get("authors"):
+            rec["authors"] = custom["authors"]
+        records.append(rec)
+
+    by_subfield: dict[str, list[dict[str, Any]]] = defaultdict(list)
+    for r in records:
+        by_subfield[r["subfield"]].append(r)
+
+    all_subfields = [sf for sf in SUBFIELD_ORDER if sf in by_subfield] + sorted(
+        sf for sf in by_subfield if sf not in SUBFIELD_ORDER
+    )
+
+    lean_total = sum(1 for r in records if "lean4" in r["artifacts"])
+    cpp_total = sum(1 for r in records if "cpp" in r["artifacts"])
+    py_total = sum(1 for r in records if "python" in r["artifacts"])
+    leaf_branches_total = sum(1 for b in prov_branches.values() if b.get("is_leaf"))
+
+    # 1. Write subfield index pages
+    for sf in all_subfields:
+        items = sorted(by_subfield[sf], key=lambda x: (x.get("date", ""), x["slug"]), reverse=True)
+        zh_title, en_desc = SUBFIELD_META.get(sf, (sf, sf))
+        lines = [
+            f"# {zh_title}（共 {len(items)} 项）",
+            "",
+            f"{en_desc} · [返回合集总览](../README.md) · [查看研究线谱系](research-lines.md)",
+            "",
+            "| 专题目录 | 标题 | 代码 / 证明 | 源分支 | 日期 |",
+            "| :--- | :--- | :--- | :--- | :--- |",
+        ]
+        for it in items:
+            art = " · ".join(
+                {"lean4": "Lean 4", "cpp": "C++", "python": "Python"}.get(a, a) for a in it["artifacts"]
+            ) or "文档"
+            title_clean = it["title"].replace("|", "\\|")
+            pbr = (it.get("primary_branch") or "—").removeprefix("research/")
+            lines.append(
+                f"| [`{it['slug']}`](../studies/{it['slug']}/README.md) | {title_clean} | {art} | `{pbr}` | {it.get('date', '')} |"
+            )
+        (index_dir / f"{sf}.md").write_text("\n".join(lines) + "\n", encoding="utf-8")
+
+    # 2. Write research-lines.md
+    leaf_list = sorted((b for b in prov_branches.values() if b.get("is_leaf")), key=lambda x: (x["date"], x["branch"]), reverse=True)
+    anc_list = sorted((b for b in prov_branches.values() if not b.get("is_leaf")), key=lambda x: (x["date"], x["branch"]), reverse=True)
+    rl_lines = [
+        f"# 原始研究分支谱系（共 {len(prov_branches)} 条源分支）",
+        "",
+        f"原始分支中包含 **{len(leaf_list)} 条叶脉研究线**（完整独立终点）与 **{len(anc_list)} 条早期祖先里程碑分支**（已完整包含在后续叶脉分支中，无重复文件冲突）。[返回合集总览](../README.md)",
+        "",
+        f"## 一、{len(leaf_list)} 条叶脉研究线（Leaf Research Lines）",
+        "",
+        "| 源仓库 / 分支 | 子方向 | 含专题数 | 提交日期 | 终点提交摘要 |",
+        "| :--- | :--- | :---: | :--- | :--- |",
+    ]
+    for b in leaf_list:
+        short_br = b["branch"].removeprefix("research/")
+        repo_short = b["repo"].split("/", 1)[1]
+        sf_zh = SUBFIELD_META.get(b["subfield"], (b["subfield"], ""))[0].split("、")[0]
+        tip_slug = b["studies"][-1] if b["studies"] else ""
+        head = b["headline"].replace("|", "\\|")
+        br_url = f"https://github.com/{b['repo']}/tree/{b['branch']}"
+        rl_lines.append(
+            f"| `{repo_short}` · [`{short_br}`]({br_url}) | [{sf_zh}]({b['subfield']}.md) | {len(b['studies'])} | {b['date']} | {head} |"
+        )
+
+    rl_lines.extend(
+        [
+            "",
+            f"## 二、{len(anc_list)} 条祖先里程碑分支（已包含于叶脉线中）",
+            "",
+            "| 源分支 | 含专题数 | 被包含于（部分叶脉线） | 日期 |",
+            "| :--- | :---: | :--- | :--- |",
+        ]
+    )
+    for b in anc_list:
+        short_br = b["branch"].removeprefix("research/")
+        br_url = f"https://github.com/{b['repo']}/tree/{b['branch']}"
+        sample_cont = ", ".join(f"`{c.removeprefix('research/')}`" for c in b["contained_in"][:3])
+        if len(b["contained_in"]) > 3:
+            sample_cont += f" 等 {len(b['contained_in'])} 条"
+        rl_lines.append(f"| [`{short_br}`]({br_url}) | {len(b['studies'])} | {sample_cont} | {b['date']} |")
+
+    (index_dir / "research-lines.md").write_text("\n".join(rl_lines) + "\n", encoding="utf-8")
+
+    # 3. Write machine-readable index/studies.json
+    studies_json = {
+        "schema_version": "1.0",
+        "hub_repo": "SHIN09-git/materials-identifiability-studies",
+        "counts": {
+            "total_studies": len(records),
+            "source_branches": len(prov_branches),
+            "leaf_research_lines": leaf_branches_total,
+            "with_python": py_total,
+            "with_cpp": cpp_total,
+            "with_lean4": lean_total,
+            "by_subfield": {sf: len(by_subfield[sf]) for sf in all_subfields},
+        },
+        "subfields": [
+            {
+                "id": sf,
+                "title_zh": SUBFIELD_META.get(sf, (sf, sf))[0],
+                "count": len(by_subfield[sf]),
+                "index_path": f"index/{sf}.md",
+            }
+            for sf in all_subfields
+        ],
+        "studies": records,
+    }
+    (index_dir / "studies.json").write_text(
+        json.dumps(studies_json, ensure_ascii=False, indent=2) + "\n",
+        encoding="utf-8",
+    )
+
+    # 4. Update README.md auto-managed blocks
+    readme_path = root / "README.md"
+    summary_md = (
+        f"> 当前收录：**{len(records)}** 项独立专题（覆盖 **{len(prov_branches)}** 条源研究分支 / **{leaf_branches_total}** 条叶脉研究线）"
+        f" · 含 Python 复算 **{py_total}** 项 · C++ **{cpp_total}** 项 · Lean 4 **{lean_total}** 项"
+    )
+    sf_lines = [
+        "| 子方向 | 专题数 | 涵盖主题 | 目录入口 |",
+        "| :--- | :---: | :--- | :--- |",
+    ]
+    for sf in all_subfields:
+        zh_title, en_desc = SUBFIELD_META.get(sf, (sf, sf))
+        sf_lines.append(f"| **{zh_title}** | **{len(by_subfield[sf])}** | {en_desc} | [`index/{sf}.md`](index/{sf}.md) |")
+
+    readme_text = readme_path.read_text(encoding="utf-8")
+    readme_text = replace_marker(readme_text, "SUMMARY", summary_md)
+    readme_text = replace_marker(readme_text, "SUBFIELDS", "\n".join(sf_lines))
+    readme_path.write_text(readme_text, encoding="utf-8")
+    return studies_json
+
+
+if __name__ == "__main__":
+    res = rebuild()
+    print(f"Rebuilt hub index: {json.dumps(res['counts'], ensure_ascii=False)}")
