@@ -44,8 +44,8 @@ SUBFIELD_META: dict[str, tuple[str, str]] = {
 STARTER_GUIDES: dict[str, list[tuple[str, str]]] = {
     "electrochemistry-batteries": [
         ("pitt-polydisperse-identifiability", "球形颗粒粒径分布变化时，PITT 瞬态电流究竟能唯一确定哪些参数。"),
-        ("pitt-published-graphite-size-replay", "基于公开石墨粒径表复算，展示单张粒径分布即可给出 11 倍 PITT 模型判别力。"),
-        ("drt-band-identifiability", "定量界定电化学阻抗谱中有多大比例的能量可被归属到单个弛豫时间（DRT）频带。"),
+        ("pitt-published-graphite-size-replay", "将公开的石墨粒径分布代入理想球形扩散模型，模拟 PITT 响应。用单一粒径拟合同一条模拟曲线时，早期估得的扩散系数约为长时间尾段估值的 11.81 倍。"),
+        ("drt-band-identifiability", "弛豫时间低于指定阈值的部分贡献了多少极化电阻？在总极化电阻已知、弛豫谱非负的条件下，研究有限个频率的阻抗测量能将这一占比限定在多窄的范围内。"),
     ],
     "porous-stokes-knudsen": [
         ("gyroid-exact-stokes-void", "针对精确几何 Schoen Gyroid 极小曲面，给出严格可认证的 Stokes 渗透率上界证书。"),
@@ -54,7 +54,7 @@ STARTER_GUIDES: dict[str, list[tuple[str, str]]] = {
     ],
     "mechanics-metamaterials-fracture": [
         ("conductivity-matched-elastic-shear", "即使电导率、固相体积与壁面积全部精确匹配，三维弹性剪切模量仍可显著分离。"),
-        ("auxetic-six-spatial-readings", "证明在三维空间中恰好 6 次标量泊松比读数即可认证全局拉胀（Auxetic）行为。"),
+        ("auxetic-six-spatial-readings", "在三维均匀线弹性模型中，按指定的 6 组方向测量同一样品的泊松比，每组的加载方向与横向测量方向垂直。若每个读数都不超过 −1 + δ，且正数 δ 足够小，则所有方向的泊松比都接近 −1。"),
         ("auxetic-five-mixed-loads", "用 5 组混合应力加载认证三维拉胀的精确权衡代价（误差阶损失平方根）。"),
     ],
     "thermal-phonon-thermoelectric": [
@@ -64,7 +64,7 @@ STARTER_GUIDES: dict[str, list[tuple[str, str]]] = {
     ],
     "diffusion-microstructure-inverse": [
         ("arrhenius-isotropic-high-contrast-sharp", "固定锚点电导率下，高反差各向同性陶瓷表观 Arrhenius 激活能的精确不可辨识界。"),
-        ("ct-thermal-step-unknown-interface-offset", "证明 6 个理想热测点即可精确定位未知平直界面的偏移位置。"),
+        ("ct-thermal-step-unknown-interface-offset", "在平直界面完全传热、温度阶跃非零的理想模型中，已知界面法向及各测点分属哪一侧。在同一已知时刻，一侧测 4 点，另一侧测 2 点，即可确定界面沿法向的位置。"),
         ("grain-boundary-junction-continuum-certificates", "给出晶界三叉结体相-对数交叉效应的严格连续介质计算证书。"),
     ],
 }

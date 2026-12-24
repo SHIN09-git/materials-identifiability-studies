@@ -5,7 +5,7 @@ Auxetics, pentamodes, elastic-conductivity tradeoffs, fracture/cracks, indentati
 ## 入门推荐（中文导读）
 
 - [**`conductivity-matched-elastic-shear`**](../studies/conductivity-matched-elastic-shear/README.md)：即使电导率、固相体积与壁面积全部精确匹配，三维弹性剪切模量仍可显著分离。
-- [**`auxetic-six-spatial-readings`**](../studies/auxetic-six-spatial-readings/README.md)：证明在三维空间中恰好 6 次标量泊松比读数即可认证全局拉胀（Auxetic）行为。
+- [**`auxetic-six-spatial-readings`**](../studies/auxetic-six-spatial-readings/README.md)：在三维均匀线弹性模型中，按指定的 6 组方向测量同一样品的泊松比，每组的加载方向与横向测量方向垂直。若每个读数都不超过 −1 + δ，且正数 δ 足够小，则所有方向的泊松比都接近 −1。
 - [**`auxetic-five-mixed-loads`**](../studies/auxetic-five-mixed-loads/README.md)：用 5 组混合应力加载认证三维拉胀的精确权衡代价（误差阶损失平方根）。
 
 ## 全部专题清单

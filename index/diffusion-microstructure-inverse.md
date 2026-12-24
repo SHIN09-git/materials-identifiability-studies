@@ -5,7 +5,7 @@ Diffusion, grain boundaries, Arrhenius kinetics, CT interfaces, texture/Winterbo
 ## 入门推荐（中文导读）
 
 - [**`arrhenius-isotropic-high-contrast-sharp`**](../studies/arrhenius-isotropic-high-contrast-sharp/README.md)：固定锚点电导率下，高反差各向同性陶瓷表观 Arrhenius 激活能的精确不可辨识界。
-- [**`ct-thermal-step-unknown-interface-offset`**](../studies/ct-thermal-step-unknown-interface-offset/README.md)：证明 6 个理想热测点即可精确定位未知平直界面的偏移位置。
+- [**`ct-thermal-step-unknown-interface-offset`**](../studies/ct-thermal-step-unknown-interface-offset/README.md)：在平直界面完全传热、温度阶跃非零的理想模型中，已知界面法向及各测点分属哪一侧。在同一已知时刻，一侧测 4 点，另一侧测 2 点，即可确定界面沿法向的位置。
 - [**`grain-boundary-junction-continuum-certificates`**](../studies/grain-boundary-junction-continuum-certificates/README.md)：给出晶界三叉结体相-对数交叉效应的严格连续介质计算证书。
 
 ## 全部专题清单

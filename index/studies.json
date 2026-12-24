@@ -818,7 +818,7 @@
         "python"
       ],
       "promoted": false,
-      "summary_zh": "证明在三维空间中恰好 6 次标量泊松比读数即可认证全局拉胀（Auxetic）行为。",
+      "summary_zh": "在三维均匀线弹性模型中，按指定的 6 组方向测量同一样品的泊松比，每组的加载方向与横向测量方向垂直。若每个读数都不超过 −1 + δ，且正数 δ 足够小，则所有方向的泊松比都接近 −1。",
       "source_repo": "SHIN09-git/microstructure-transport-limits",
       "primary_branch": "research/auxetic-readout-certificates-20261220",
       "leaf_branches": [
@@ -4746,7 +4746,7 @@
         "python"
       ],
       "promoted": false,
-      "summary_zh": "证明 6 个理想热测点即可精确定位未知平直界面的偏移位置。",
+      "summary_zh": "在平直界面完全传热、温度阶跃非零的理想模型中，已知界面法向及各测点分属哪一侧。在同一已知时刻，一侧测 4 点，另一侧测 2 点，即可确定界面沿法向的位置。",
       "source_repo": "SHIN09-git/microstructure-transport-limits",
       "primary_branch": "research/ct-transport-audit-20261220",
       "leaf_branches": [
@@ -5502,7 +5502,7 @@
       "date": "2026-12-20",
       "artifacts": [],
       "promoted": false,
-      "summary_zh": "定量界定电化学阻抗谱中有多大比例的能量可被归属到单个弛豫时间（DRT）频带。",
+      "summary_zh": "弛豫时间低于指定阈值的部分贡献了多少极化电阻？在总极化电阻已知、弛豫谱非负的条件下，研究有限个频率的阻抗测量能将这一占比限定在多窄的范围内。",
       "source_repo": "SHIN09-git/pem-load-transfer-audit",
       "primary_branch": "research/drt-band-identifiability-20261219",
       "leaf_branches": [
@@ -11805,7 +11805,7 @@
         "python"
       ],
       "promoted": false,
-      "summary_zh": "基于公开石墨粒径表复算，展示单张粒径分布即可给出 11 倍 PITT 模型判别力。",
+      "summary_zh": "将公开的石墨粒径分布代入理想球形扩散模型，模拟 PITT 响应。用单一粒径拟合同一条模拟曲线时，早期估得的扩散系数约为长时间尾段估值的 11.81 倍。",
       "source_repo": "SHIN09-git/microstructure-transport-limits",
       "primary_branch": "research/pitt-particle-inverse-20261220",
       "leaf_branches": [

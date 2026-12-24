@@ -5,8 +5,8 @@ MIEC impedance, PITT/DVA, cycling pressure, separators, electrolytes, microkinet
 ## 入门推荐（中文导读）
 
 - [**`pitt-polydisperse-identifiability`**](../studies/pitt-polydisperse-identifiability/README.md)：球形颗粒粒径分布变化时，PITT 瞬态电流究竟能唯一确定哪些参数。
-- [**`pitt-published-graphite-size-replay`**](../studies/pitt-published-graphite-size-replay/README.md)：基于公开石墨粒径表复算，展示单张粒径分布即可给出 11 倍 PITT 模型判别力。
-- [**`drt-band-identifiability`**](../studies/drt-band-identifiability/README.md)：定量界定电化学阻抗谱中有多大比例的能量可被归属到单个弛豫时间（DRT）频带。
+- [**`pitt-published-graphite-size-replay`**](../studies/pitt-published-graphite-size-replay/README.md)：将公开的石墨粒径分布代入理想球形扩散模型，模拟 PITT 响应。用单一粒径拟合同一条模拟曲线时，早期估得的扩散系数约为长时间尾段估值的 11.81 倍。
+- [**`drt-band-identifiability`**](../studies/drt-band-identifiability/README.md)：弛豫时间低于指定阈值的部分贡献了多少极化电阻？在总极化电阻已知、弛豫谱非负的条件下，研究有限个频率的阻抗测量能将这一占比限定在多窄的范围内。
 
 ## 全部专题清单
 
