@@ -1,5 +1,5 @@
 id: mat-identifiability-studies-hub
-title_zh: "材料微结构表征与多物理场反演可辨识性专题库（755 项研究）"
+title_zh: "材料微结构表征与多物理场反演可辨识性专题库"
 title_en: "Materials Microstructure & Multiphysics Identifiability Studies (L2 Hub)"
 domain: materials-science
 subfield: micro-transport
@@ -12,4 +12,4 @@ verification: [python-exact, lean4]
 catalog_file: index/studies.json
 studies_dirs: [studies]
 entry: README.md
-summary_zh: "无损汇聚 94 条多物理场研究分支中的 755 项专题研究（多孔 Stokes/Knudsen、扩散/晶界/CT、力学超材料/断裂、电化学/电池、热/声子/热电），原样保留全部内部互链与溯源信息。"
+summary_zh: "持续收录材料微结构表征与多物理场反演专题研究（多孔 Stokes/Knudsen、扩散/晶界/CT、力学超材料/断裂、电化学/电池、热/声子/热电），原样保留全部内部互链与溯源信息。"

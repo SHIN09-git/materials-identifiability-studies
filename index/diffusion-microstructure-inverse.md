@@ -2,6 +2,14 @@
 
 Diffusion, grain boundaries, Arrhenius kinetics, CT interfaces, texture/Winterbottom & depth inversion · [返回合集总览](../README.md) · [查看研究线谱系](research-lines.md)
 
+## 入门推荐（中文导读）
+
+- [**`arrhenius-isotropic-high-contrast-sharp`**](../studies/arrhenius-isotropic-high-contrast-sharp/README.md)：固定锚点电导率下，高反差各向同性陶瓷表观 Arrhenius 激活能的精确不可辨识界。
+- [**`ct-thermal-step-unknown-interface-offset`**](../studies/ct-thermal-step-unknown-interface-offset/README.md)：证明 6 个理想热测点即可精确定位未知平直界面的偏移位置。
+- [**`grain-boundary-junction-continuum-certificates`**](../studies/grain-boundary-junction-continuum-certificates/README.md)：给出晶界三叉结体相-对数交叉效应的严格连续介质计算证书。
+
+## 全部专题清单
+
 | 专题目录 | 标题 | 代码 / 证明 | 源分支 | 日期 |
 | :--- | :--- | :--- | :--- | :--- |
 | [`winterbottom-topview-silhouette-inverse`](../studies/winterbottom-topview-silhouette-inverse/README.md) | Top-view silhouettes of truncated Wulff bodies recover shape and calibrate the cut | Python | `winterbottom-inverse-20261220` | 2026-12-21 |

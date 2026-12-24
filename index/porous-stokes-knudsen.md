@@ -2,6 +2,14 @@
 
 Periodic Stokes permeability, Gyroid/Schwarz TPMS, scaffolds, Brinkman & Knudsen transport · [返回合集总览](../README.md) · [查看研究线谱系](research-lines.md)
 
+## 入门推荐（中文导读）
+
+- [**`gyroid-exact-stokes-void`**](../studies/gyroid-exact-stokes-void/README.md)：针对精确几何 Schoen Gyroid 极小曲面，给出严格可认证的 Stokes 渗透率上界证书。
+- [**`knudsen-matched-chord`**](../studies/knudsen-matched-chord/README.md)：证明体积分数与平均弦长完全一致时，连通立方多孔介质的 Knudsen 输运仍无法闭合。
+- [**`schwarz-exact-formation`**](../studies/schwarz-exact-formation/README.md)：证明精确 Schwarz P/D 界面的有效电导率严格低于对称单极点近似公式。
+
+## 全部专题清单
+
 | 专题目录 | 标题 | 代码 / 证明 | 源分支 | 日期 |
 | :--- | :--- | :--- | :--- | :--- |
 | [`wall-slip-layer-passive-inertia`](../studies/wall-slip-layer-passive-inertia/README.md) | A true slip and a depleted film: what inertia can distinguish in planar rheometry | Python | `wall-slip-layer-inverse-20261220` | 2026-12-21 |

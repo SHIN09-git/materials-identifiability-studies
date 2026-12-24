@@ -2,6 +2,14 @@
 
 Auxetics, pentamodes, elastic-conductivity tradeoffs, fracture/cracks, indentation, flexoelectricity & viscoelasticity · [返回合集总览](../README.md) · [查看研究线谱系](research-lines.md)
 
+## 入门推荐（中文导读）
+
+- [**`conductivity-matched-elastic-shear`**](../studies/conductivity-matched-elastic-shear/README.md)：即使电导率、固相体积与壁面积全部精确匹配，三维弹性剪切模量仍可显著分离。
+- [**`auxetic-six-spatial-readings`**](../studies/auxetic-six-spatial-readings/README.md)：证明在三维空间中恰好 6 次标量泊松比读数即可认证全局拉胀（Auxetic）行为。
+- [**`auxetic-five-mixed-loads`**](../studies/auxetic-five-mixed-loads/README.md)：用 5 组混合应力加载认证三维拉胀的精确权衡代价（误差阶损失平方根）。
+
+## 全部专题清单
+
 | 专题目录 | 标题 | 代码 / 证明 | 源分支 | 日期 |
 | :--- | :--- | :--- | :--- | :--- |
 | [`indentation-shear-onset-depth`](../studies/indentation-shear-onset-depth/README.md) | A high-wavenumber compliance defect locates the first shear-grading depth | Python | `graded-indentation-readout-20261220` | 2026-12-21 |

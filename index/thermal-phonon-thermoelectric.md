@@ -2,6 +2,14 @@
 
 Thermal waves/phase, phonon MFP, thermoelectric Seebeck reversal, thermal desorption & Matsubara continuation · [返回合集总览](../README.md) · [查看研究线谱系](research-lines.md)
 
+## 入门推荐（中文导读）
+
+- [**`phonon-mfp-accumulation-rates`**](../studies/phonon-mfp-accumulation-rates/README.md)：在密度先验下导出声子平均自由程（MFP）累积曲线反演的精确噪声极限律。
+- [**`isotropic-seebeck-reversal`**](../studies/isotropic-seebeck-reversal/README.md)：证明 2D/3D 各向同性复合材料的纵向 Seebeck 符号反转及最优指数尺度。
+- [**`cattaneo-volume-phase-only-test`**](../studies/cattaneo-volume-phase-only-test/README.md)：证明仅需 3 次纯相位读数即可在匹配体模态下检测 Cattaneo 热记忆效应。
+
+## 全部专题清单
+
 | 专题目录 | 标题 | 代码 / 证明 | 源分支 | 日期 |
 | :--- | :--- | :--- | :--- | :--- |
 | [`volumetric-thermal-shear-inverse`](../studies/volumetric-thermal-shear-inverse/README.md) | Exact identifiability and sharp finite-window resolution of depth-dependent thermal shear | Python | `patterned-thermal-face-20261220` | 2026-12-21 |

@@ -2,6 +2,14 @@
 
 MIEC impedance, PITT/DVA, cycling pressure, separators, electrolytes, microkinetics & DRT bands · [返回合集总览](../README.md) · [查看研究线谱系](research-lines.md)
 
+## 入门推荐（中文导读）
+
+- [**`pitt-polydisperse-identifiability`**](../studies/pitt-polydisperse-identifiability/README.md)：球形颗粒粒径分布变化时，PITT 瞬态电流究竟能唯一确定哪些参数。
+- [**`pitt-published-graphite-size-replay`**](../studies/pitt-published-graphite-size-replay/README.md)：基于公开石墨粒径表复算，展示单张粒径分布即可给出 11 倍 PITT 模型判别力。
+- [**`drt-band-identifiability`**](../studies/drt-band-identifiability/README.md)：定量界定电化学阻抗谱中有多大比例的能量可被归属到单个弛豫时间（DRT）频带。
+
+## 全部专题清单
+
 | 专题目录 | 标题 | 代码 / 证明 | 源分支 | 日期 |
 | :--- | :--- | :--- | :--- | :--- |
 | [`stack-pressure-weighted-spectrum-reweighting`](../studies/stack-pressure-weighted-spectrum-reweighting/README.md) | The physical relaxation measure is stable in the correct weighted metric without upper support | Python | `cycling-pressure-waveform-20261220` | 2026-12-21 |

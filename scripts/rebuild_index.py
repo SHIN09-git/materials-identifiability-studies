@@ -8,12 +8,14 @@ from __future__ import annotations
 
 import json
 import re
-import sys
 from collections import defaultdict
 from pathlib import Path
 from typing import Any
 
 ROOT = Path(__file__).resolve().parent.parent
+
+# Non-study helper directories under studies/ (e.g. upstream link pointers) excluded from study counts.
+AUXILIARY_DIRS = {"transport"}
 
 SUBFIELD_META: dict[str, tuple[str, str]] = {
     "diffusion-microstructure-inverse": (
@@ -36,6 +38,35 @@ SUBFIELD_META: dict[str, tuple[str, str]] = {
         "热输运、声子平均自由程、热电与谱反演",
         "Thermal waves/phase, phonon MFP, thermoelectric Seebeck reversal, thermal desorption & Matsubara continuation",
     ),
+}
+
+# Curated Chinese starter notes (slug, concise Chinese guide) verified against study READMEs.
+STARTER_GUIDES: dict[str, list[tuple[str, str]]] = {
+    "electrochemistry-batteries": [
+        ("pitt-polydisperse-identifiability", "球形颗粒粒径分布变化时，PITT 瞬态电流究竟能唯一确定哪些参数。"),
+        ("pitt-published-graphite-size-replay", "基于公开石墨粒径表复算，展示单张粒径分布即可给出 11 倍 PITT 模型判别力。"),
+        ("drt-band-identifiability", "定量界定电化学阻抗谱中有多大比例的能量可被归属到单个弛豫时间（DRT）频带。"),
+    ],
+    "porous-stokes-knudsen": [
+        ("gyroid-exact-stokes-void", "针对精确几何 Schoen Gyroid 极小曲面，给出严格可认证的 Stokes 渗透率上界证书。"),
+        ("knudsen-matched-chord", "证明体积分数与平均弦长完全一致时，连通立方多孔介质的 Knudsen 输运仍无法闭合。"),
+        ("schwarz-exact-formation", "证明精确 Schwarz P/D 界面的有效电导率严格低于对称单极点近似公式。"),
+    ],
+    "mechanics-metamaterials-fracture": [
+        ("conductivity-matched-elastic-shear", "即使电导率、固相体积与壁面积全部精确匹配，三维弹性剪切模量仍可显著分离。"),
+        ("auxetic-six-spatial-readings", "证明在三维空间中恰好 6 次标量泊松比读数即可认证全局拉胀（Auxetic）行为。"),
+        ("auxetic-five-mixed-loads", "用 5 组混合应力加载认证三维拉胀的精确权衡代价（误差阶损失平方根）。"),
+    ],
+    "thermal-phonon-thermoelectric": [
+        ("phonon-mfp-accumulation-rates", "在密度先验下导出声子平均自由程（MFP）累积曲线反演的精确噪声极限律。"),
+        ("isotropic-seebeck-reversal", "证明 2D/3D 各向同性复合材料的纵向 Seebeck 符号反转及最优指数尺度。"),
+        ("cattaneo-volume-phase-only-test", "证明仅需 3 次纯相位读数即可在匹配体模态下检测 Cattaneo 热记忆效应。"),
+    ],
+    "diffusion-microstructure-inverse": [
+        ("arrhenius-isotropic-high-contrast-sharp", "固定锚点电导率下，高反差各向同性陶瓷表观 Arrhenius 激活能的精确不可辨识界。"),
+        ("ct-thermal-step-unknown-interface-offset", "证明 6 个理想热测点即可精确定位未知平直界面的偏移位置。"),
+        ("grain-boundary-junction-continuum-certificates", "给出晶界三叉结体相-对数交叉效应的严格连续介质计算证书。"),
+    ],
 }
 
 SUBFIELD_ORDER = list(SUBFIELD_META.keys())
@@ -107,6 +138,15 @@ def _detect_artifacts(study_dir: Path) -> list[str]:
     return tags
 
 
+def list_study_dirs(root: Path = ROOT) -> list[Path]:
+    """Return sorted study directories under studies/, excluding dotfiles and auxiliary helper dirs."""
+    studies_dir = root / "studies"
+    return sorted(
+        (p for p in studies_dir.iterdir() if p.is_dir() and not p.name.startswith(".") and p.name not in AUXILIARY_DIRS),
+        key=lambda p: p.name,
+    )
+
+
 def replace_marker(text: str, name: str, replacement: str) -> str:
     start_tag = f"<!-- AUTO-{name}:START -->"
     end_tag = f"<!-- AUTO-{name}:END -->"
@@ -117,7 +157,6 @@ def replace_marker(text: str, name: str, replacement: str) -> str:
 
 
 def rebuild(root: Path = ROOT) -> dict[str, Any]:
-    studies_dir = root / "studies"
     index_dir = root / "index"
     index_dir.mkdir(parents=True, exist_ok=True)
     prov_path = root / "data" / "provenance.json"
@@ -125,10 +164,12 @@ def rebuild(root: Path = ROOT) -> dict[str, Any]:
     prov_studies: dict[str, Any] = prov.get("studies", {})
     prov_branches: dict[str, Any] = prov.get("branches", {})
 
+    starter_zh_by_slug = {
+        slug: note for guides in STARTER_GUIDES.values() for slug, note in guides
+    }
+
     records: list[dict[str, Any]] = []
-    for entry in sorted(studies_dir.iterdir(), key=lambda p: p.name):
-        if not entry.is_dir() or entry.name.startswith("."):
-            continue
+    for entry in list_study_dirs(root):
         slug = entry.name
         pmeta = prov_studies.get(slug, {})
         custom_yml = entry / "STUDY.yml"
@@ -149,7 +190,7 @@ def rebuild(root: Path = ROOT) -> dict[str, Any]:
             "date": custom.get("date") or pmeta.get("date") or "",
             "artifacts": artifacts,
             "promoted": bool(custom.get("promoted", False)),
-            "summary_zh": custom.get("summary_zh") or heading,
+            "summary_zh": custom.get("summary_zh") or starter_zh_by_slug.get(slug) or heading,
             "source_repo": pmeta.get("source_repo"),
             "primary_branch": pmeta.get("primary_branch"),
             "leaf_branches": pmeta.get("leaf_branches", []),
@@ -160,6 +201,7 @@ def rebuild(root: Path = ROOT) -> dict[str, Any]:
             rec["authors"] = custom["authors"]
         records.append(rec)
 
+    by_slug = {r["slug"]: r for r in records}
     by_subfield: dict[str, list[dict[str, Any]]] = defaultdict(list)
     for r in records:
         by_subfield[r["subfield"]].append(r)
@@ -173,7 +215,7 @@ def rebuild(root: Path = ROOT) -> dict[str, Any]:
     py_total = sum(1 for r in records if "python" in r["artifacts"])
     leaf_branches_total = sum(1 for b in prov_branches.values() if b.get("is_leaf"))
 
-    # 1. Write subfield index pages
+    # 1. Write subfield index pages (with curated Chinese starter section at top)
     for sf in all_subfields:
         items = sorted(by_subfield[sf], key=lambda x: (x.get("date", ""), x["slug"]), reverse=True)
         zh_title, en_desc = SUBFIELD_META.get(sf, (sf, sf))
@@ -182,15 +224,28 @@ def rebuild(root: Path = ROOT) -> dict[str, Any]:
             "",
             f"{en_desc} · [返回合集总览](../README.md) · [查看研究线谱系](research-lines.md)",
             "",
-            "| 专题目录 | 标题 | 代码 / 证明 | 源分支 | 日期 |",
-            "| :--- | :--- | :--- | :--- | :--- |",
         ]
+        guides = [(slug, note) for slug, note in STARTER_GUIDES.get(sf, []) if slug in by_slug]
+        if guides:
+            lines.append("## 入门推荐（中文导读）")
+            lines.append("")
+            for slug, note in guides:
+                lines.append(f"- [**`{slug}`**](../studies/{slug}/README.md)：{note}")
+            lines.append("")
+            lines.append("## 全部专题清单")
+            lines.append("")
+        lines.extend(
+            [
+                "| 专题目录 | 标题 | 代码 / 证明 | 源分支 | 日期 |",
+                "| :--- | :--- | :--- | :--- | :--- |",
+            ]
+        )
         for it in items:
             art = " · ".join(
                 {"lean4": "Lean 4", "cpp": "C++", "python": "Python"}.get(a, a) for a in it["artifacts"]
             ) or "文档"
             title_clean = it["title"].replace("|", "\\|")
-            pbr = (it.get("primary_branch") or "—").removeprefix("research/")
+            pbr = (it.get("primary_branch") or "新增").removeprefix("research/")
             lines.append(
                 f"| [`{it['slug']}`](../studies/{it['slug']}/README.md) | {title_clean} | {art} | `{pbr}` | {it.get('date', '')} |"
             )
@@ -200,9 +255,9 @@ def rebuild(root: Path = ROOT) -> dict[str, Any]:
     leaf_list = sorted((b for b in prov_branches.values() if b.get("is_leaf")), key=lambda x: (x["date"], x["branch"]), reverse=True)
     anc_list = sorted((b for b in prov_branches.values() if not b.get("is_leaf")), key=lambda x: (x["date"], x["branch"]), reverse=True)
     rl_lines = [
-        f"# 原始研究分支谱系（共 {len(prov_branches)} 条源分支）",
+        f"# 原始研究分支谱系（首批 {len(prov_branches)} 条源分支）",
         "",
-        f"原始分支中包含 **{len(leaf_list)} 条叶脉研究线**（完整独立终点）与 **{len(anc_list)} 条早期祖先里程碑分支**（已完整包含在后续叶脉分支中，无重复文件冲突）。[返回合集总览](../README.md)",
+        f"首批归档包含 **{len(leaf_list)} 条叶脉研究线**（完整独立终点）与 **{len(anc_list)} 条早期祖先里程碑分支**（已完整包含在后续叶脉分支中，无重复文件冲突）。[返回合集总览](../README.md)",
         "",
         f"## 一、{len(leaf_list)} 条叶脉研究线（Leaf Research Lines）",
         "",
@@ -213,7 +268,6 @@ def rebuild(root: Path = ROOT) -> dict[str, Any]:
         short_br = b["branch"].removeprefix("research/")
         repo_short = b["repo"].split("/", 1)[1]
         sf_zh = SUBFIELD_META.get(b["subfield"], (b["subfield"], ""))[0].split("、")[0]
-        tip_slug = b["studies"][-1] if b["studies"] else ""
         head = b["headline"].replace("|", "\\|")
         br_url = f"https://github.com/{b['repo']}/tree/{b['branch']}"
         rl_lines.append(
@@ -245,6 +299,7 @@ def rebuild(root: Path = ROOT) -> dict[str, Any]:
         "hub_repo": "SHIN09-git/materials-identifiability-studies",
         "counts": {
             "total_studies": len(records),
+            "initial_migrated_studies": len(prov_studies),
             "source_branches": len(prov_branches),
             "leaf_research_lines": leaf_branches_total,
             "with_python": py_total,
@@ -271,7 +326,7 @@ def rebuild(root: Path = ROOT) -> dict[str, Any]:
     # 4. Update README.md auto-managed blocks
     readme_path = root / "README.md"
     summary_md = (
-        f"> 当前收录：**{len(records)}** 项独立专题（覆盖 **{len(prov_branches)}** 条源研究分支 / **{leaf_branches_total}** 条叶脉研究线）"
+        f"> 当前收录：**{len(records)}** 项专题（首批溯源 **{len(prov_studies)}** 项 / **{len(prov_branches)}** 条源分支）"
         f" · 含 Python 复算 **{py_total}** 项 · C++ **{cpp_total}** 项 · Lean 4 **{lean_total}** 项"
     )
     sf_lines = [
@@ -282,9 +337,21 @@ def rebuild(root: Path = ROOT) -> dict[str, Any]:
         zh_title, en_desc = SUBFIELD_META.get(sf, (sf, sf))
         sf_lines.append(f"| **{zh_title}** | **{len(by_subfield[sf])}** | {en_desc} | [`index/{sf}.md`](index/{sf}.md) |")
 
+    starter_lines: list[str] = []
+    for sf in all_subfields:
+        guides = [(slug, note) for slug, note in STARTER_GUIDES.get(sf, []) if slug in by_slug]
+        if not guides:
+            continue
+        zh_short = SUBFIELD_META.get(sf, (sf, ""))[0]
+        starter_lines.append(f"- **{zh_short}**（[查看全部 {len(by_subfield[sf])} 项](index/{sf}.md)）")
+        for slug, note in guides:
+            starter_lines.append(f"  - [`{slug}`](studies/{slug}/README.md)：{note}")
+
     readme_text = readme_path.read_text(encoding="utf-8")
     readme_text = replace_marker(readme_text, "SUMMARY", summary_md)
     readme_text = replace_marker(readme_text, "SUBFIELDS", "\n".join(sf_lines))
+    if "<!-- AUTO-STARTERS:START -->" in readme_text:
+        readme_text = replace_marker(readme_text, "STARTERS", "\n".join(starter_lines))
     readme_path.write_text(readme_text, encoding="utf-8")
     return studies_json
 

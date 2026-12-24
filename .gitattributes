@@ -1,0 +1,12 @@
+# Preserve LF line endings across platforms so SHA256SUMS checks stay consistent on Windows/macOS/Linux
+* text=auto eol=lf
+*.md text eol=lf
+*.py text eol=lf
+*.cpp text eol=lf
+*.h text eol=lf
+*.lean text eol=lf
+*.txt text eol=lf
+*.json text eol=lf
+*.yml text eol=lf
+*.csv text eol=lf
+SHA256SUMS text eol=lf
