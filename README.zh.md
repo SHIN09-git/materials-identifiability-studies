@@ -68,3 +68,7 @@
 3. **相关上游旗舰仓**：
    - [microstructure-transport-limits](https://github.com/SHIN09-git/microstructure-transport-limits)（3D 256³ 24-体素导电率反例旗舰包，首批 753 项专题的源分支所在仓）
    - [pem-load-transfer-audit](https://github.com/SHIN09-git/pem-load-transfer-audit)（PEM 水电解跨负载审计，首批 2 项 DRT 专题的源分支所在仓）
+
+## 授权 / License
+
+本项目有权许可的原创研究材料采用 [MITNC-1.1](LICENSE)。[授权说明](LICENSING.md)列出了适用版本和例外。

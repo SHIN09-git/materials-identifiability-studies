@@ -68,3 +68,7 @@ This repository is the **L2 research hub** for `SHIN09-git`, organizing focused 
 3. **Upstream Flagship Repositories**:
    - [microstructure-transport-limits](https://github.com/SHIN09-git/microstructure-transport-limits) — 3D 256³ 24-voxel continuum conductivity counterexample & sparse-probe certificates (source of the initial 753 migrated studies)
    - [pem-load-transfer-audit](https://github.com/SHIN09-git/pem-load-transfer-audit) — PEM water electrolysis cross-load audit (source of the initial 2 DRT studies)
+
+## License
+
+Original research materials are available under [MITNC-1.1](LICENSE) to the extent the publisher can license them. See [scope, exceptions and covered snapshots](LICENSING.md) for details.
