@@ -1,0 +1,6 @@
+subfield: "electrochemistry-batteries"
+date: "2026-12-28"
+title_en: "Sharp reading counts for noisy affine separator extrapolation at four error caps"
+title_zh: "隔膜压缩外推在四档读数误差下的最少测量次数"
+summary_en: "Three to six thickness readings reach the full-band limit within 1%, with an adaptive lower bound for one fewer reading."
+summary_zh: "只在 50% 至 100% 厚度测量，外推至 25% 厚度。四档误差下达到连续最优误差 1.01 倍以内，各需 3、4、5、6 次。"

@@ -5,7 +5,7 @@
 This repository is the **L2 research hub** for `SHIN09-git`, organizing focused studies on microstructure characterization, transport bounds, electrochemistry, mechanics, and thermal/phonon inverse identifiability on `main` under `studies/`.
 
 <!-- AUTO-SUMMARY:START -->
-> Indexed studies: **760** (initial migrated lineage: **755** studies across **94** source branches) · Python **756** · C++ **1** · Lean 4 **1**
+> Indexed studies: **761** (initial migrated lineage: **755** studies across **94** source branches) · Python **757** · C++ **1** · Lean 4 **1**
 <!-- AUTO-SUMMARY:END -->
 
 > **Lossless Archive & Provenance (2026-12-24)**: The initial 755 study directories migrated from 94 source `research/*` branches were copied **byte-for-byte** under a flat `studies/<slug>/` layout so all 493 cross-study relative links (`../<sibling>/README.md`) remain intact without modifying any source branch or checksum. Original repositories, branches, introducing commit SHAs, and Git tree SHAs are recorded in [`data/provenance.json`](data/provenance.json); the live index is in [`index/studies.json`](index/studies.json). These are open research notes and verification scripts, not peer-reviewed journal articles.
@@ -19,7 +19,7 @@ This repository is the **L2 research hub** for `SHIN09-git`, organizing focused 
 | :--- | :---: | :--- | :--- |
 | **Diffusion, Grain Boundaries, Arrhenius & Microstructure Inverse** | **307** | Diffusion, grain boundaries, Arrhenius kinetics, CT interfaces, texture/Winterbottom & depth inversion | [`index/diffusion-microstructure-inverse.md`](index/diffusion-microstructure-inverse.md) |
 | **Mechanics, Metamaterials, Fracture & Indentation** | **147** | Auxetics, pentamodes, elastic-conductivity tradeoffs, fracture/cracks, indentation, flexoelectricity & viscoelasticity | [`index/mechanics-metamaterials-fracture.md`](index/mechanics-metamaterials-fracture.md) |
-| **Electrochemistry, Batteries, Impedance & Separators** | **110** | MIEC impedance, PITT/DVA, cycling pressure, separators, electrolytes, microkinetics & DRT bands | [`index/electrochemistry-batteries.md`](index/electrochemistry-batteries.md) |
+| **Electrochemistry, Batteries, Impedance & Separators** | **111** | MIEC impedance, PITT/DVA, cycling pressure, separators, electrolytes, microkinetics & DRT bands | [`index/electrochemistry-batteries.md`](index/electrochemistry-batteries.md) |
 | **Porous Media, Stokes Permeability, TPMS & Knudsen Transport** | **98** | Periodic Stokes permeability, Gyroid/Schwarz TPMS, scaffolds, Brinkman & Knudsen transport | [`index/porous-stokes-knudsen.md`](index/porous-stokes-knudsen.md) |
 | **Thermal Transport, Phonon MFP, Thermoelectrics & Spectral Inverse** | **98** | Thermal waves/phase, phonon MFP, thermoelectric Seebeck reversal, thermal desorption & Matsubara continuation | [`index/thermal-phonon-thermoelectric.md`](index/thermal-phonon-thermoelectric.md) |
 <!-- AUTO-SUBFIELDS:END -->
@@ -40,7 +40,7 @@ This repository is the **L2 research hub** for `SHIN09-git`, organizing focused 
   - [`conductivity-matched-elastic-shear`](studies/conductivity-matched-elastic-shear/README.md): Shows that matching conductivity, solid volume fraction, and wall area still leaves 3D elastic shear modulus separated.
   - [`auxetic-six-spatial-readings`](studies/auxetic-six-spatial-readings/README.md): In a 3D homogeneous linear elastic medium, measuring Poisson's ratio along six prescribed orthogonal load/transverse direction pairs with every reading ≤ −1 + δ (for sufficiently small δ > 0) forces all directional Poisson's ratios close to −1.
   - [`auxetic-five-mixed-loads`](studies/auxetic-five-mixed-loads/README.md): Quantifies the sharp tradeoff when certifying 3D auxetic behavior from five mixed-stress loads (losing a square-root factor in error scaling).
-- **Electrochemistry, Batteries, Impedance & Separators** ([all 110 studies](index/electrochemistry-batteries.md))
+- **Electrochemistry, Batteries, Impedance & Separators** ([all 111 studies](index/electrochemistry-batteries.md))
   - [`pitt-polydisperse-identifiability`](studies/pitt-polydisperse-identifiability/README.md): Identifies what parameters a spherical PITT transient determines when particle sizes vary.
   - [`pitt-published-graphite-size-replay`](studies/pitt-published-graphite-size-replay/README.md): Substitutes a published graphite particle-size distribution into an ideal spherical diffusion PITT model; fitting that simulated curve with a single particle size gives an early-time diffusivity estimate ~11.81× the long-time tail estimate.
   - [`drt-band-identifiability`](studies/drt-band-identifiability/README.md): With known total polarization resistance and a nonnegative relaxation spectrum, bounds how tightly finite-frequency impedance measurements constrain the polarization-resistance share below a relaxation-time threshold.

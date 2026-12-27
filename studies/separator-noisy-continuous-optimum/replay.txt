@@ -1,0 +1,4 @@
+error cap 1e-3, 3 reads, boxes [28, 1], minimax in (5944436301224,5944436301225) x 1e-14
+error cap 1e-4, 4 reads, boxes [29, 28], minimax in (2871801224232,2871801224233) x 1e-14
+error cap 1e-5, 5 reads, boxes [55, 28], minimax in (1395562571988,1395562571989) x 1e-14
+error cap 1e-6, 6 reads, boxes [55, 54], minimax in (680835996082,680835996083) x 1e-14

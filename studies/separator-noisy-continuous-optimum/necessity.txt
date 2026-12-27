@@ -1,0 +1,4 @@
+noise 1e-3: at most 2 adaptive reads force error > 0.0738
+noise 1e-4: at most 3 adaptive reads force error > 0.0336
+noise 1e-5: at most 4 adaptive reads force error > 0.0157
+noise 1e-6: at most 5 adaptive reads force error > 0.0074

@@ -2,17 +2,17 @@
   "schema_version": "1.0",
   "hub_repo": "SHIN09-git/materials-identifiability-studies",
   "counts": {
-    "total_studies": 760,
+    "total_studies": 761,
     "initial_migrated_studies": 755,
     "source_branches": 94,
     "leaf_research_lines": 62,
-    "with_python": 756,
+    "with_python": 757,
     "with_cpp": 1,
     "with_lean4": 1,
     "by_subfield": {
       "diffusion-microstructure-inverse": 307,
       "mechanics-metamaterials-fracture": 147,
-      "electrochemistry-batteries": 110,
+      "electrochemistry-batteries": 111,
       "porous-stokes-knudsen": 98,
       "thermal-phonon-thermoelectric": 98
     }
@@ -36,7 +36,7 @@
       "id": "electrochemistry-batteries",
       "title_en": "Electrochemistry, Batteries, Impedance & Separators",
       "title_zh": "电池、电化学阻抗（MIEC/PITT/DVA/DRT）与隔膜/电解液",
-      "count": 110,
+      "count": 111,
       "index_path": "index/electrochemistry-batteries.md"
     },
     {
@@ -13958,6 +13958,27 @@
       "promoted": false,
       "summary_en": "A product formula for arbitrary thickness readings with exact finite-pore witnesses and sharp single-target adaptive cost.",
       "summary_zh": "任意精确厚度读数的最坏导电率差有显式乘积公式。预测区间外一点时，自适应测量不能改善最坏误差下确界。",
+      "source_repo": null,
+      "primary_branch": null,
+      "leaf_branches": [],
+      "source_commit": null,
+      "tree_sha": null
+    },
+    {
+      "id": "mis-separator-noisy-continuous-optimum",
+      "slug": "separator-noisy-continuous-optimum",
+      "path": "studies/separator-noisy-continuous-optimum",
+      "title": "Sharp reading counts for noisy affine separator extrapolation at four error caps",
+      "title_en": "Sharp reading counts for noisy affine separator extrapolation at four error caps",
+      "title_zh": "隔膜压缩外推在四档读数误差下的最少测量次数",
+      "subfield": "electrochemistry-batteries",
+      "date": "2026-12-28",
+      "artifacts": [
+        "python"
+      ],
+      "promoted": false,
+      "summary_en": "Three to six thickness readings reach the full-band limit within 1%, with an adaptive lower bound for one fewer reading.",
+      "summary_zh": "只在 50% 至 100% 厚度测量，外推至 25% 厚度。四档误差下达到连续最优误差 1.01 倍以内，各需 3、4、5、6 次。",
       "source_repo": null,
       "primary_branch": null,
       "leaf_branches": [],
