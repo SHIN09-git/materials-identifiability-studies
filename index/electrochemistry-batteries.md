@@ -1,4 +1,4 @@
-# Electrochemistry, Batteries, Impedance & Separators (107 studies)
+# Electrochemistry, Batteries, Impedance & Separators (108 studies)
 
 电池、电化学阻抗（MIEC/PITT/DVA/DRT）与隔膜/电解液 · [Hub Home (EN)](../README.md) · [中文总览](../README.zh.md) · [Branch Lineage](research-lines.md)
 
@@ -12,6 +12,7 @@
 
 | Study | Title | Artifacts | Source Branch | Date |
 | :--- | :--- | :--- | :--- | :--- |
+| [`pitt-joint-finite-sampling`](../studies/pitt-joint-finite-sampling/README.md) | Sharp time-sample and noise limits for joint PITT heterogeneity | Python | `added` | 2026-12-28 |
 | [`drt-noise-optimal-spacing`](../studies/drt-noise-optimal-spacing/README.md) | Noise-optimal two-frequency impedance spacing and a finite-error global enclosure | Python | `added` | 2026-12-28 |
 | [`drt-global-two-frequency`](../studies/drt-global-two-frequency/README.md) | The global two-frequency limit for a fourfold gap in relaxation time | Python | `added` | 2026-12-28 |
 | [`stack-pressure-weighted-spectrum-reweighting`](../studies/stack-pressure-weighted-spectrum-reweighting/README.md) | The physical relaxation measure is stable in the correct weighted metric without upper support | Python | `cycling-pressure-waveform-20261220` | 2026-12-21 |

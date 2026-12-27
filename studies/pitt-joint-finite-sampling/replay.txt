@@ -1,0 +1,6 @@
+Riccati and hyperbolic series agree to degree 48; tail ratio <= 333/784
+two power-series recurrences agree for 1 <= m <= 192, 0 <= j <= 24
+m=8 polynomial-part replay, mixed moment gap 127/2
+m=12 polynomial-part replay, mixed moment gap 2047/2
+m=16 polynomial-part replay, mixed moment gap 32767/2
+16-node balanced example matches mass and three linear summaries

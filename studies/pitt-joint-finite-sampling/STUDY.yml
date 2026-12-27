@@ -1,0 +1,6 @@
+subfield: "electrochemistry-batteries"
+date: "2026-12-28"
+title_en: "Sharp time-sample and noise limits for joint PITT heterogeneity"
+title_zh: "颗粒扩散和界面反应联合分布的有限采样极限"
+summary_en: "A two-dimensional Wasserstein rate controlled by both bounded error and the number of scalar controlled PITT readings."
+summary_zh: "在已知界面速率倍数的理想球形颗粒模型下，建立联合分布的有限采样与噪声双重界，并展示直接插值的巨大误差放大。"

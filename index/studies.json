@@ -2,17 +2,17 @@
   "schema_version": "1.0",
   "hub_repo": "SHIN09-git/materials-identifiability-studies",
   "counts": {
-    "total_studies": 757,
+    "total_studies": 758,
     "initial_migrated_studies": 755,
     "source_branches": 94,
     "leaf_research_lines": 62,
-    "with_python": 753,
+    "with_python": 754,
     "with_cpp": 1,
     "with_lean4": 1,
     "by_subfield": {
       "diffusion-microstructure-inverse": 307,
       "mechanics-metamaterials-fracture": 147,
-      "electrochemistry-batteries": 107,
+      "electrochemistry-batteries": 108,
       "porous-stokes-knudsen": 98,
       "thermal-phonon-thermoelectric": 98
     }
@@ -36,7 +36,7 @@
       "id": "electrochemistry-batteries",
       "title_en": "Electrochemistry, Batteries, Impedance & Separators",
       "title_zh": "电池、电化学阻抗（MIEC/PITT/DVA/DRT）与隔膜/电解液",
-      "count": 107,
+      "count": 108,
       "index_path": "index/electrochemistry-batteries.md"
     },
     {
@@ -12796,6 +12796,27 @@
       ],
       "source_commit": "cd10d3cac45c09daef5277b48dee7aa970e18f0b",
       "tree_sha": "ae36bace2117b2bac7fa109ba5ed950ec5af35d7"
+    },
+    {
+      "id": "mis-pitt-joint-finite-sampling",
+      "slug": "pitt-joint-finite-sampling",
+      "path": "studies/pitt-joint-finite-sampling",
+      "title": "Sharp time-sample and noise limits for joint PITT heterogeneity",
+      "title_en": "Sharp time-sample and noise limits for joint PITT heterogeneity",
+      "title_zh": "颗粒扩散和界面反应联合分布的有限采样极限",
+      "subfield": "electrochemistry-batteries",
+      "date": "2026-12-28",
+      "artifacts": [
+        "python"
+      ],
+      "promoted": false,
+      "summary_en": "A two-dimensional Wasserstein rate controlled by both bounded error and the number of scalar controlled PITT readings.",
+      "summary_zh": "在已知界面速率倍数的理想球形颗粒模型下，建立联合分布的有限采样与噪声双重界，并展示直接插值的巨大误差放大。",
+      "source_repo": null,
+      "primary_branch": null,
+      "leaf_branches": [],
+      "source_commit": null,
+      "tree_sha": null
     },
     {
       "id": "mis-pitt-joint-heterogeneity-control",
