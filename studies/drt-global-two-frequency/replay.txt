@@ -1,0 +1,4 @@
+unique zero in radius 1e-30; 0.08040294126803681 < E < 0.08040294126803682
+four sign inequalities; seven contacts, no extra zeros
+two six-node inequalities cover all frequency pairs up to inversion
+1.80504689972255495 < limiting scaled frequency < 1.80504689972255496

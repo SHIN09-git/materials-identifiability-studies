@@ -2,17 +2,17 @@
   "schema_version": "1.0",
   "hub_repo": "SHIN09-git/materials-identifiability-studies",
   "counts": {
-    "total_studies": 755,
+    "total_studies": 756,
     "initial_migrated_studies": 755,
     "source_branches": 94,
     "leaf_research_lines": 62,
-    "with_python": 751,
+    "with_python": 752,
     "with_cpp": 1,
     "with_lean4": 1,
     "by_subfield": {
       "diffusion-microstructure-inverse": 307,
       "mechanics-metamaterials-fracture": 147,
-      "electrochemistry-batteries": 105,
+      "electrochemistry-batteries": 106,
       "porous-stokes-knudsen": 98,
       "thermal-phonon-thermoelectric": 98
     }
@@ -36,7 +36,7 @@
       "id": "electrochemistry-batteries",
       "title_en": "Electrochemistry, Batteries, Impedance & Separators",
       "title_zh": "电池、电化学阻抗（MIEC/PITT/DVA/DRT）与隔膜/电解液",
-      "count": 105,
+      "count": 106,
       "index_path": "index/electrochemistry-batteries.md"
     },
     {
@@ -6035,6 +6035,27 @@
       ],
       "source_commit": "57922ab56d26f81646aadc318bd7bfc63738b6de",
       "tree_sha": "e6f8d137df204426f388a728520db827c9666730"
+    },
+    {
+      "id": "mis-drt-global-two-frequency",
+      "slug": "drt-global-two-frequency",
+      "path": "studies/drt-global-two-frequency",
+      "title": "The global two-frequency limit for a fourfold gap in relaxation time",
+      "title_en": "The global two-frequency limit for a fourfold gap in relaxation time",
+      "title_zh": "弛豫时间相隔四倍时的双频阻抗全局极限",
+      "subfield": "electrochemistry-batteries",
+      "date": "2026-12-28",
+      "artifacts": [
+        "python"
+      ],
+      "promoted": false,
+      "summary_en": "Two alternating certificates bound every fixed pair, with an unattained sharp width of 0.08040294127 times the total resistance.",
+      "summary_zh": "正 Debye 谱有四倍时间间隔时，两个无噪声复阻抗读数留下的最坏区间宽度下确界为总极化电阻的 8.0403%。",
+      "source_repo": null,
+      "primary_branch": null,
+      "leaf_branches": [],
+      "source_commit": null,
+      "tree_sha": null
     },
     {
       "id": "mis-dual-phase-lag-collocated-stieltjes-cutoff",

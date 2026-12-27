@@ -1,4 +1,4 @@
-# Electrochemistry, Batteries, Impedance & Separators (105 studies)
+# Electrochemistry, Batteries, Impedance & Separators (106 studies)
 
 电池、电化学阻抗（MIEC/PITT/DVA/DRT）与隔膜/电解液 · [Hub Home (EN)](../README.md) · [中文总览](../README.zh.md) · [Branch Lineage](research-lines.md)
 
@@ -12,6 +12,7 @@
 
 | Study | Title | Artifacts | Source Branch | Date |
 | :--- | :--- | :--- | :--- | :--- |
+| [`drt-global-two-frequency`](../studies/drt-global-two-frequency/README.md) | The global two-frequency limit for a fourfold gap in relaxation time | Python | `added` | 2026-12-28 |
 | [`stack-pressure-weighted-spectrum-reweighting`](../studies/stack-pressure-weighted-spectrum-reweighting/README.md) | The physical relaxation measure is stable in the correct weighted metric without upper support | Python | `cycling-pressure-waveform-20261220` | 2026-12-21 |
 | [`stack-pressure-variable-frequency-spectrum-resolution`](../studies/stack-pressure-variable-frequency-spectrum-resolution/README.md) | Choosing a calibration frequency band removes the extra integer-grid log-log penalty | Python | `cycling-pressure-waveform-20261220` | 2026-12-21 |
 | [`stack-pressure-unbounded-spectrum-frequency-threshold`](../studies/stack-pressure-unbounded-spectrum-frequency-threshold/README.md) | The exact frequency threshold for unbounded passive relaxation spectra | Python | `cycling-pressure-waveform-20261220` | 2026-12-21 |
