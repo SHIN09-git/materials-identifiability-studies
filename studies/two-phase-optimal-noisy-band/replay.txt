@@ -1,0 +1,20 @@
+degree 1, 4 required reads; contraction < 1/2 in radius 1e-24, center displacement < radius/4; strict interlacing
+  rounded design t: 2/3 1234959631/2000000000 2354855039/5000000000 2319009363/10000000000
+  target x=1/49
+  multiplicative factor in (1030396246297237784, 1030396246297237785) x 1e-18
+  share radius in (80659734193113783, 80659734193113784) x 1e-18
+  10-decimal interior settings within 1e-16 of both limits
+  target x=1/81
+  multiplicative factor in (1093269005359813633, 1093269005359813634) x 1e-18
+  share radius in (157530792952652773, 157530792952652774) x 1e-18
+  10-decimal interior settings within 1e-16 of both limits
+degree 2, 3 required reads; contraction < 1/2 in radius 1e-24, center displacement < radius/4; strict interlacing
+  rounded design t: 2/3 6134851379/10000000000 868031049/2000000000
+  target x=1/49
+  multiplicative factor in (1028117458998474227, 1028117458998474228) x 1e-18
+  share radius in (74678957850713266, 74678957850713267) x 1e-18
+  10-decimal interior settings within 1e-16 of both limits
+  target x=1/81
+  multiplicative factor in (1086641555735396971, 1086641555735396972) x 1e-18
+  share radius in (148446269700022118, 148446269700022119) x 1e-18
+  10-decimal interior settings within 1e-16 of both limits

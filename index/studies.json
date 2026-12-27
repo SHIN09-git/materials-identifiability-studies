@@ -2,15 +2,15 @@
   "schema_version": "1.0",
   "hub_repo": "SHIN09-git/materials-identifiability-studies",
   "counts": {
-    "total_studies": 765,
+    "total_studies": 766,
     "initial_migrated_studies": 755,
     "source_branches": 94,
     "leaf_research_lines": 62,
-    "with_python": 761,
+    "with_python": 762,
     "with_cpp": 1,
     "with_lean4": 1,
     "by_subfield": {
-      "diffusion-microstructure-inverse": 310,
+      "diffusion-microstructure-inverse": 311,
       "mechanics-metamaterials-fracture": 147,
       "electrochemistry-batteries": 112,
       "porous-stokes-knudsen": 98,
@@ -22,7 +22,7 @@
       "id": "diffusion-microstructure-inverse",
       "title_en": "Diffusion, Grain Boundaries, Arrhenius & Microstructure Inverse",
       "title_zh": "扩散、晶界、Arrhenius、微结构 CT 与深度反演",
-      "count": 310,
+      "count": 311,
       "index_path": "index/diffusion-microstructure-inverse.md"
     },
     {
@@ -16697,6 +16697,27 @@
       "promoted": false,
       "summary_en": "Alternating subsets of interval endpoints determine two rational responses attaining all stronger-contrast conductivity and phase-power limits simultaneously.",
       "summary_zh": "任意已知相分数和有限读数区间下，两件固定层合材料同时达到更强对比度范围内电导率与相功率占比的边界，附有理数求解器。",
+      "source_repo": null,
+      "primary_branch": null,
+      "leaf_branches": [],
+      "source_commit": null,
+      "tree_sha": null
+    },
+    {
+      "id": "mis-two-phase-optimal-noisy-band",
+      "slug": "two-phase-optimal-noisy-band",
+      "path": "studies/two-phase-optimal-noisy-band",
+      "title": "Exact counts for noisy full-band conductivity and phase-power extrapolation",
+      "title_en": "Exact counts for noisy full-band conductivity and phase-power extrapolation",
+      "title_zh": "含噪电导率与相功率外推中替代连续测量的最少次数",
+      "subfield": "diffusion-microstructure-inverse",
+      "date": "2026-12-28",
+      "artifacts": [
+        "python"
+      ],
+      "promoted": false,
+      "summary_en": "A weighted disk product gives the exact count at equal fractions. A rational contraction proves that four directional or three planar isotropic readings suffice at factor 1.001.",
+      "summary_zh": "两相各占一半时证明连续测量的最少次数判据。对比度从 1/25 到 1、误差因子 1.001，方向性需四次，二维各向同性需三次。",
       "source_repo": null,
       "primary_branch": null,
       "leaf_branches": [],

@@ -1,0 +1,6 @@
+subfield: "diffusion-microstructure-inverse"
+date: "2026-12-28"
+title_en: "Exact counts for noisy full-band conductivity and phase-power extrapolation"
+title_zh: "含噪电导率与相功率外推中替代连续测量的最少次数"
+summary_en: "A weighted disk product gives the exact count at equal fractions. A rational contraction proves that four directional or three planar isotropic readings suffice at factor 1.001."
+summary_zh: "两相各占一半时证明连续测量的最少次数判据。对比度从 1/25 到 1、误差因子 1.001，方向性需四次，二维各向同性需三次。"
