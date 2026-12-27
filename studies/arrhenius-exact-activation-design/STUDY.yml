@@ -1,0 +1,6 @@
+subfield: "diffusion-microstructure-inverse"
+date: "2026-12-28"
+title_en: "Exact phase-power design with no local conductivity reading"
+title_zh: "没有目标点电导率读数时的精确功率占比测量设计"
+summary_en: "Two quadratic ratios give the conditional extrema. At equal fractions the optimal probes can cluster strictly inside the band, improving an example by over 14%."
+summary_zh: "把任意已知相分数的条件区间化为两个二次式之比的极值。等相分数时解决区间外选点，给出内部测点优于最近端点超过 14% 的例子。"

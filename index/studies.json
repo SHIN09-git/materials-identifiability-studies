@@ -2,15 +2,15 @@
   "schema_version": "1.0",
   "hub_repo": "SHIN09-git/materials-identifiability-studies",
   "counts": {
-    "total_studies": 763,
+    "total_studies": 764,
     "initial_migrated_studies": 755,
     "source_branches": 94,
     "leaf_research_lines": 62,
-    "with_python": 759,
+    "with_python": 760,
     "with_cpp": 1,
     "with_lean4": 1,
     "by_subfield": {
-      "diffusion-microstructure-inverse": 308,
+      "diffusion-microstructure-inverse": 309,
       "mechanics-metamaterials-fracture": 147,
       "electrochemistry-batteries": 112,
       "porous-stokes-knudsen": 98,
@@ -22,7 +22,7 @@
       "id": "diffusion-microstructure-inverse",
       "title_en": "Diffusion, Grain Boundaries, Arrhenius & Microstructure Inverse",
       "title_zh": "扩散、晶界、Arrhenius、微结构 CT 与深度反演",
-      "count": 308,
+      "count": 309,
       "index_path": "index/diffusion-microstructure-inverse.md"
     },
     {
@@ -261,6 +261,27 @@
       ],
       "source_commit": "cc624cbd01c16d678f659e056129fc924d053548",
       "tree_sha": "f148bb8a7b6e6fc4fd4b75ac2869b8bf75cf7ef2"
+    },
+    {
+      "id": "mis-arrhenius-exact-activation-design",
+      "slug": "arrhenius-exact-activation-design",
+      "path": "studies/arrhenius-exact-activation-design",
+      "title": "Exact phase-power design with no local conductivity reading",
+      "title_en": "Exact phase-power design with no local conductivity reading",
+      "title_zh": "没有目标点电导率读数时的精确功率占比测量设计",
+      "subfield": "diffusion-microstructure-inverse",
+      "date": "2026-12-28",
+      "artifacts": [
+        "python"
+      ],
+      "promoted": false,
+      "summary_en": "Two quadratic ratios give the conditional extrema. At equal fractions the optimal probes can cluster strictly inside the band, improving an example by over 14%.",
+      "summary_zh": "把任意已知相分数的条件区间化为两个二次式之比的极值。等相分数时解决区间外选点，给出内部测点优于最近端点超过 14% 的例子。",
+      "source_repo": null,
+      "primary_branch": null,
+      "leaf_branches": [],
+      "source_commit": null,
+      "tree_sha": null
     },
     {
       "id": "mis-arrhenius-exact-two-phase-extrapolation",

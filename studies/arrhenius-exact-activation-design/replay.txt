@@ -1,0 +1,8 @@
+half fraction, degree 1, x0=1/49, three exact reads: unanchored share [0.392198581560, 0.607801418440]
+half fraction, degree 2, x0=1/49, three exact reads: unanchored share [0.433019821834, 0.566980178166]
+asymmetric directional data, x0=1/49, min 0.199536131512, max 0.364761074436
+weak target x0=1/4, two directional probes
+optimal cluster x in (0.07085644165706903, 0.07085644165706904)
+infimal radius in (0.00565524921400729, 0.00565524921400730)
+nearest endpoint cluster in (0.00665189235844239, 0.00665189235844240)
+distinct rational probes within 1e-14, improvement over nearest endpoint > 14%
