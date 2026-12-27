@@ -2,15 +2,15 @@
   "schema_version": "1.0",
   "hub_repo": "SHIN09-git/materials-identifiability-studies",
   "counts": {
-    "total_studies": 764,
+    "total_studies": 765,
     "initial_migrated_studies": 755,
     "source_branches": 94,
     "leaf_research_lines": 62,
-    "with_python": 760,
+    "with_python": 761,
     "with_cpp": 1,
     "with_lean4": 1,
     "by_subfield": {
-      "diffusion-microstructure-inverse": 309,
+      "diffusion-microstructure-inverse": 310,
       "mechanics-metamaterials-fracture": 147,
       "electrochemistry-batteries": 112,
       "porous-stokes-knudsen": 98,
@@ -22,7 +22,7 @@
       "id": "diffusion-microstructure-inverse",
       "title_en": "Diffusion, Grain Boundaries, Arrhenius & Microstructure Inverse",
       "title_zh": "扩散、晶界、Arrhenius、微结构 CT 与深度反演",
-      "count": 309,
+      "count": 310,
       "index_path": "index/diffusion-microstructure-inverse.md"
     },
     {
@@ -16676,6 +16676,27 @@
       "promoted": false,
       "summary_en": "Closed minimax formulas for response, log response and locally anchored activation, with adaptive lower bounds and physical pairs for both directional and planar isotropic data.",
       "summary_zh": "给出方向性与二维各向同性模型下的精确测量误差公式、相容区间递推和达到最大分歧的层合材料配比。",
+      "source_repo": null,
+      "primary_branch": null,
+      "leaf_branches": [],
+      "source_commit": null,
+      "tree_sha": null
+    },
+    {
+      "id": "mis-two-phase-interval-envelopes",
+      "slug": "two-phase-interval-envelopes",
+      "path": "studies/two-phase-interval-envelopes",
+      "title": "Two laminate envelopes for conductivity and phase power from interval readings",
+      "title_en": "Two laminate envelopes for conductivity and phase power from interval readings",
+      "title_zh": "区间电导率数据下整段外推共用的两件极端层合材料",
+      "subfield": "diffusion-microstructure-inverse",
+      "date": "2026-12-28",
+      "artifacts": [
+        "python"
+      ],
+      "promoted": false,
+      "summary_en": "Alternating subsets of interval endpoints determine two rational responses attaining all stronger-contrast conductivity and phase-power limits simultaneously.",
+      "summary_zh": "任意已知相分数和有限读数区间下，两件固定层合材料同时达到更强对比度范围内电导率与相功率占比的边界，附有理数求解器。",
       "source_repo": null,
       "primary_branch": null,
       "leaf_branches": [],

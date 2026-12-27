@@ -1,0 +1,6 @@
+subfield: "diffusion-microstructure-inverse"
+date: "2026-12-28"
+title_en: "Two laminate envelopes for conductivity and phase power from interval readings"
+title_zh: "区间电导率数据下整段外推共用的两件极端层合材料"
+summary_en: "Alternating subsets of interval endpoints determine two rational responses attaining all stronger-contrast conductivity and phase-power limits simultaneously."
+summary_zh: "任意已知相分数和有限读数区间下，两件固定层合材料同时达到更强对比度范围内电导率与相功率占比的边界，附有理数求解器。"

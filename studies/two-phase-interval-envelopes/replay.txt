@@ -1,0 +1,8 @@
+degree 1, effective t nodes: 2/3 1/2 1/3 1/7
+  x=1/49, h=[0.1359562062, 0.1501085156] share=[0.3795715456, 0.6204242501]
+  x=1/81, h=[0.0974620725, 0.1266720527] share=[0.2951309730, 0.7048640741]
+degree 2, effective t nodes: 2/3 1/2 1/3
+  x=1/49, h=[0.1371524754, 0.1487984583] share=[0.3982559131, 0.6017511046]
+  x=1/81, h=[0.0993737287, 0.1242338061] share=[0.3179961279, 0.6820127040]
+exact and nested interval comparisons: 40
+inconsistent, reciprocal, redundant, saturated and empty inputs checked

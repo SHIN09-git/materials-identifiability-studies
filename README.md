@@ -5,7 +5,7 @@
 This repository is the **L2 research hub** for `SHIN09-git`, organizing focused studies on microstructure characterization, transport bounds, electrochemistry, mechanics, and thermal/phonon inverse identifiability on `main` under `studies/`.
 
 <!-- AUTO-SUMMARY:START -->
-> Indexed studies: **764** (initial migrated lineage: **755** studies across **94** source branches) · Python **760** · C++ **1** · Lean 4 **1**
+> Indexed studies: **765** (initial migrated lineage: **755** studies across **94** source branches) · Python **761** · C++ **1** · Lean 4 **1**
 <!-- AUTO-SUMMARY:END -->
 
 > **Lossless Archive & Provenance (2026-12-24)**: The initial 755 study directories migrated from 94 source `research/*` branches were copied **byte-for-byte** under a flat `studies/<slug>/` layout so all 493 cross-study relative links (`../<sibling>/README.md`) remain intact without modifying any source branch or checksum. Original repositories, branches, introducing commit SHAs, and Git tree SHAs are recorded in [`data/provenance.json`](data/provenance.json); the live index is in [`index/studies.json`](index/studies.json). These are open research notes and verification scripts, not peer-reviewed journal articles.
@@ -17,7 +17,7 @@ This repository is the **L2 research hub** for `SHIN09-git`, organizing focused 
 <!-- AUTO-SUBFIELDS:START -->
 | Subfield | Studies | Scope | Index |
 | :--- | :---: | :--- | :--- |
-| **Diffusion, Grain Boundaries, Arrhenius & Microstructure Inverse** | **309** | Diffusion, grain boundaries, Arrhenius kinetics, CT interfaces, texture/Winterbottom & depth inversion | [`index/diffusion-microstructure-inverse.md`](index/diffusion-microstructure-inverse.md) |
+| **Diffusion, Grain Boundaries, Arrhenius & Microstructure Inverse** | **310** | Diffusion, grain boundaries, Arrhenius kinetics, CT interfaces, texture/Winterbottom & depth inversion | [`index/diffusion-microstructure-inverse.md`](index/diffusion-microstructure-inverse.md) |
 | **Mechanics, Metamaterials, Fracture & Indentation** | **147** | Auxetics, pentamodes, elastic-conductivity tradeoffs, fracture/cracks, indentation, flexoelectricity & viscoelasticity | [`index/mechanics-metamaterials-fracture.md`](index/mechanics-metamaterials-fracture.md) |
 | **Electrochemistry, Batteries, Impedance & Separators** | **112** | MIEC impedance, PITT/DVA, cycling pressure, separators, electrolytes, microkinetics & DRT bands | [`index/electrochemistry-batteries.md`](index/electrochemistry-batteries.md) |
 | **Porous Media, Stokes Permeability, TPMS & Knudsen Transport** | **98** | Periodic Stokes permeability, Gyroid/Schwarz TPMS, scaffolds, Brinkman & Knudsen transport | [`index/porous-stokes-knudsen.md`](index/porous-stokes-knudsen.md) |
@@ -32,7 +32,7 @@ This repository is the **L2 research hub** for `SHIN09-git`, organizing focused 
 ## 2. Selected Starter Guides
 
 <!-- AUTO-STARTERS:START -->
-- **Diffusion, Grain Boundaries, Arrhenius & Microstructure Inverse** ([all 309 studies](index/diffusion-microstructure-inverse.md))
+- **Diffusion, Grain Boundaries, Arrhenius & Microstructure Inverse** ([all 310 studies](index/diffusion-microstructure-inverse.md))
   - [`arrhenius-isotropic-high-contrast-sharp`](studies/arrhenius-isotropic-high-contrast-sharp/README.md): Establishes sharp high-contrast apparent Arrhenius activation-energy ambiguity for isotropic ceramics at a fixed conductivity anchor.
   - [`ct-thermal-step-unknown-interface-offset`](studies/ct-thermal-step-unknown-interface-offset/README.md): In an ideal perfectly conducting planar interface model with nonzero temperature jump, known normal, and known side assignment, measuring 4 points on one side and 2 on the other at one known time determines the normal interface position.
   - [`grain-boundary-junction-continuum-certificates`](studies/grain-boundary-junction-continuum-certificates/README.md): Provides certified continuum examples for the bulk-logarithmic triple-junction crossover in grain-boundary transport.

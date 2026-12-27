@@ -1,4 +1,4 @@
-# Diffusion, Grain Boundaries, Arrhenius & Microstructure Inverse (309 studies)
+# Diffusion, Grain Boundaries, Arrhenius & Microstructure Inverse (310 studies)
 
 扩散、晶界、Arrhenius、微结构 CT 与深度反演 · [Hub Home (EN)](../README.md) · [中文总览](../README.zh.md) · [Branch Lineage](research-lines.md)
 
@@ -12,6 +12,7 @@
 
 | Study | Title | Artifacts | Source Branch | Date |
 | :--- | :--- | :--- | :--- | :--- |
+| [`two-phase-interval-envelopes`](../studies/two-phase-interval-envelopes/README.md) | Two laminate envelopes for conductivity and phase power from interval readings | Python | `added` | 2026-12-28 |
 | [`two-phase-exact-contrast-queries`](../studies/two-phase-exact-contrast-queries/README.md) | Exact contrast-query radii and extremal two-phase laminate recipes | Python | `added` | 2026-12-28 |
 | [`arrhenius-exact-activation-design`](../studies/arrhenius-exact-activation-design/README.md) | Exact phase-power design with no local conductivity reading | Python | `added` | 2026-12-28 |
 | [`winterbottom-topview-silhouette-inverse`](../studies/winterbottom-topview-silhouette-inverse/README.md) | Top-view silhouettes of truncated Wulff bodies recover shape and calibrate the cut | Python | `winterbottom-inverse-20261220` | 2026-12-21 |
