@@ -1,0 +1,6 @@
+subfield: "diffusion-microstructure-inverse"
+date: "2026-12-28"
+title_en: "A displaced conductivity reading can beat a perfect reading at the activation target"
+title_zh: "越过目标对比度测一次，能否比在目标点精确测量更好地估计功率占比"
+summary_en: "Matching joint error laws quantify auxiliary placement and noise. A certified noisy two-probe example reduces share error by over 82% relative to a perfect local-reading benchmark."
+summary_zh: "给出观测位置、次数和噪声的联合误差量级。若允许一次越过目标对比度测量，双测点含噪例的功率占比误差可比精确本地测量基准降低超过 82%。"

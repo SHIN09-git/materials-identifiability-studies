@@ -1,0 +1,7 @@
+1 band + 1 displaced, contrasts 1/25 151321/13039321
+  sharp radius in (8275808150130776,8275808150130777) x 1e-18; reduction > 82% vs exact local floor 3/64
+2 band + 1 displaced, contrasts 8281/95481 1/25 169/12544
+  sharp radius in (4309150820297244,4309150820297245) x 1e-18; reduction > 44% vs exact local floor 1/128
+three exact band probes + noisy local: optimal cluster x=9/196
+  radius 916500/99999919 vs nearest endpoint 2863969/299999757
+exact displaced optimum: distance 0.053117970205, radius 0.000069359171

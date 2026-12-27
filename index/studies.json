@@ -2,15 +2,15 @@
   "schema_version": "1.0",
   "hub_repo": "SHIN09-git/materials-identifiability-studies",
   "counts": {
-    "total_studies": 766,
+    "total_studies": 767,
     "initial_migrated_studies": 755,
     "source_branches": 94,
     "leaf_research_lines": 62,
-    "with_python": 762,
+    "with_python": 763,
     "with_cpp": 1,
     "with_lean4": 1,
     "by_subfield": {
-      "diffusion-microstructure-inverse": 311,
+      "diffusion-microstructure-inverse": 312,
       "mechanics-metamaterials-fracture": 147,
       "electrochemistry-batteries": 112,
       "porous-stokes-knudsen": 98,
@@ -22,7 +22,7 @@
       "id": "diffusion-microstructure-inverse",
       "title_en": "Diffusion, Grain Boundaries, Arrhenius & Microstructure Inverse",
       "title_zh": "扩散、晶界、Arrhenius、微结构 CT 与深度反演",
-      "count": 311,
+      "count": 312,
       "index_path": "index/diffusion-microstructure-inverse.md"
     },
     {
@@ -261,6 +261,27 @@
       ],
       "source_commit": "cc624cbd01c16d678f659e056129fc924d053548",
       "tree_sha": "f148bb8a7b6e6fc4fd4b75ac2869b8bf75cf7ef2"
+    },
+    {
+      "id": "mis-arrhenius-displaced-anchor",
+      "slug": "arrhenius-displaced-anchor",
+      "path": "studies/arrhenius-displaced-anchor",
+      "title": "A displaced conductivity reading can beat a perfect reading at the activation target",
+      "title_en": "A displaced conductivity reading can beat a perfect reading at the activation target",
+      "title_zh": "越过目标对比度测一次，能否比在目标点精确测量更好地估计功率占比",
+      "subfield": "diffusion-microstructure-inverse",
+      "date": "2026-12-28",
+      "artifacts": [
+        "python"
+      ],
+      "promoted": false,
+      "summary_en": "Matching joint error laws quantify auxiliary placement and noise. A certified noisy two-probe example reduces share error by over 82% relative to a perfect local-reading benchmark.",
+      "summary_zh": "给出观测位置、次数和噪声的联合误差量级。若允许一次越过目标对比度测量，双测点含噪例的功率占比误差可比精确本地测量基准降低超过 82%。",
+      "source_repo": null,
+      "primary_branch": null,
+      "leaf_branches": [],
+      "source_commit": null,
+      "tree_sha": null
     },
     {
       "id": "mis-arrhenius-exact-activation-design",

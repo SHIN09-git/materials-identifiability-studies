@@ -1,4 +1,4 @@
-# Diffusion, Grain Boundaries, Arrhenius & Microstructure Inverse (311 studies)
+# Diffusion, Grain Boundaries, Arrhenius & Microstructure Inverse (312 studies)
 
 扩散、晶界、Arrhenius、微结构 CT 与深度反演 · [Hub Home (EN)](../README.md) · [中文总览](../README.zh.md) · [Branch Lineage](research-lines.md)
 
@@ -16,6 +16,7 @@
 | [`two-phase-interval-envelopes`](../studies/two-phase-interval-envelopes/README.md) | Two laminate envelopes for conductivity and phase power from interval readings | Python | `added` | 2026-12-28 |
 | [`two-phase-exact-contrast-queries`](../studies/two-phase-exact-contrast-queries/README.md) | Exact contrast-query radii and extremal two-phase laminate recipes | Python | `added` | 2026-12-28 |
 | [`arrhenius-exact-activation-design`](../studies/arrhenius-exact-activation-design/README.md) | Exact phase-power design with no local conductivity reading | Python | `added` | 2026-12-28 |
+| [`arrhenius-displaced-anchor`](../studies/arrhenius-displaced-anchor/README.md) | A displaced conductivity reading can beat a perfect reading at the activation target | Python | `added` | 2026-12-28 |
 | [`winterbottom-topview-silhouette-inverse`](../studies/winterbottom-topview-silhouette-inverse/README.md) | Top-view silhouettes of truncated Wulff bodies recover shape and calibrate the cut | Python | `winterbottom-inverse-20261220` | 2026-12-21 |
 | [`winterbottom-silhouette-sharp-view-rate`](../studies/winterbottom-silhouette-sharp-view-rate/README.md) | Sharp finite-view rates for registered Winterbottom silhouettes | Python | `winterbottom-inverse-20261220` | 2026-12-21 |
 | [`winterbottom-normal-cover`](../studies/winterbottom-normal-cover/README.md) | When supported crystal caps recover the missing Wulff shape | Python | `winterbottom-inverse-20261220` | 2026-12-21 |
