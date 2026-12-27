@@ -2,15 +2,15 @@
   "schema_version": "1.0",
   "hub_repo": "SHIN09-git/materials-identifiability-studies",
   "counts": {
-    "total_studies": 762,
+    "total_studies": 763,
     "initial_migrated_studies": 755,
     "source_branches": 94,
     "leaf_research_lines": 62,
-    "with_python": 758,
+    "with_python": 759,
     "with_cpp": 1,
     "with_lean4": 1,
     "by_subfield": {
-      "diffusion-microstructure-inverse": 307,
+      "diffusion-microstructure-inverse": 308,
       "mechanics-metamaterials-fracture": 147,
       "electrochemistry-batteries": 112,
       "porous-stokes-knudsen": 98,
@@ -22,7 +22,7 @@
       "id": "diffusion-microstructure-inverse",
       "title_en": "Diffusion, Grain Boundaries, Arrhenius & Microstructure Inverse",
       "title_zh": "扩散、晶界、Arrhenius、微结构 CT 与深度反演",
-      "count": 307,
+      "count": 308,
       "index_path": "index/diffusion-microstructure-inverse.md"
     },
     {
@@ -16639,6 +16639,27 @@
       ],
       "source_commit": "b623eb10cf2dd2088f69bb59d9f4e8988bd1ed99",
       "tree_sha": "ef61a2c6242bac0ca1b7b87d9abd05c6dda6a5be"
+    },
+    {
+      "id": "mis-two-phase-exact-contrast-queries",
+      "slug": "two-phase-exact-contrast-queries",
+      "path": "studies/two-phase-exact-contrast-queries",
+      "title": "Exact contrast-query radii and extremal two-phase laminate recipes",
+      "title_en": "Exact contrast-query radii and extremal two-phase laminate recipes",
+      "title_zh": "两相复合材料对比度测量的精确误差与极端层合结构",
+      "subfield": "diffusion-microstructure-inverse",
+      "date": "2026-12-28",
+      "artifacts": [
+        "python"
+      ],
+      "promoted": false,
+      "summary_en": "Closed minimax formulas for response, log response and locally anchored activation, with adaptive lower bounds and physical pairs for both directional and planar isotropic data.",
+      "summary_zh": "给出方向性与二维各向同性模型下的精确测量误差公式、相容区间递推和达到最大分歧的层合材料配比。",
+      "source_repo": null,
+      "primary_branch": null,
+      "leaf_branches": [],
+      "source_commit": null,
+      "tree_sha": null
     },
     {
       "id": "mis-uniform-length-pinned-crack-resolution",

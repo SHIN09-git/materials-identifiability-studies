@@ -1,0 +1,6 @@
+subfield: "diffusion-microstructure-inverse"
+date: "2026-12-28"
+title_en: "Exact contrast-query radii and extremal two-phase laminate recipes"
+title_zh: "两相复合材料对比度测量的精确误差与极端层合结构"
+summary_en: "Closed minimax formulas for response, log response and locally anchored activation, with adaptive lower bounds and physical pairs for both directional and planar isotropic data."
+summary_zh: "给出方向性与二维各向同性模型下的精确测量误差公式、相容区间递推和达到最大分歧的层合材料配比。"

@@ -5,7 +5,7 @@
 本仓库是 `SHIN09-git` 的 **L2 专题合集仓（Research Hub）**，将原本分散在未合并研究分支中的材料微结构、输运、电化学、力学与热/声子反演专题**无损汇总到 `main` 分支的 `studies/` 目录**，并持续接收后续新增专题，使所有专题可被直接浏览、检索、引用与自动纳入个人主页总目录。
 
 <!-- AUTO-SUMMARY:START -->
-> 当前收录：**762** 项专题（首批溯源 **755** 项 / **94** 条源分支） · 含 Python 复算 **758** 项 · C++ **1** 项 · Lean 4 **1** 项
+> 当前收录：**763** 项专题（首批溯源 **755** 项 / **94** 条源分支） · 含 Python 复算 **759** 项 · C++ **1** 项 · Lean 4 **1** 项
 <!-- AUTO-SUMMARY:END -->
 
 > **首批归档与无损溯源说明（2026-12-24）**：首批迁移自 94 条源分支的 755 个专题目录均**逐字节原样复制**（`studies/<slug>/` 保持原有平级结构，完整保留 493 篇专题文档之间的 `../<sibling>/README.md` 内部互链），未改动或删除源仓库的任何分支。每项首批迁移研究的原始仓库、分支、引入 Commit SHA 与 Git Tree SHA 均记录在 [`data/provenance.json`](data/provenance.json)；当前全量索引见 [`index/studies.json`](index/studies.json)。所有专题均为公开研究记录与计算/形式化检查，尚未经过期刊同行评审。
@@ -17,7 +17,7 @@
 <!-- AUTO-SUBFIELDS:START -->
 | 子方向 | 专题数 | 涵盖主题 | 目录入口 |
 | :--- | :---: | :--- | :--- |
-| **扩散、晶界、Arrhenius、微结构 CT 与深度反演** | **307** | Diffusion, grain boundaries, Arrhenius kinetics, CT interfaces, texture/Winterbottom & depth inversion | [`index/diffusion-microstructure-inverse.md`](index/diffusion-microstructure-inverse.md) |
+| **扩散、晶界、Arrhenius、微结构 CT 与深度反演** | **308** | Diffusion, grain boundaries, Arrhenius kinetics, CT interfaces, texture/Winterbottom & depth inversion | [`index/diffusion-microstructure-inverse.md`](index/diffusion-microstructure-inverse.md) |
 | **力学超材料（拉胀/五模）、断裂、压痕与粘弹性** | **147** | Auxetics, pentamodes, elastic-conductivity tradeoffs, fracture/cracks, indentation, flexoelectricity & viscoelasticity | [`index/mechanics-metamaterials-fracture.md`](index/mechanics-metamaterials-fracture.md) |
 | **电池、电化学阻抗（MIEC/PITT/DVA/DRT）与隔膜/电解液** | **112** | MIEC impedance, PITT/DVA, cycling pressure, separators, electrolytes, microkinetics & DRT bands | [`index/electrochemistry-batteries.md`](index/electrochemistry-batteries.md) |
 | **多孔介质、Stokes 渗透率、TPMS 与 Knudsen 气体输运** | **98** | Periodic Stokes permeability, Gyroid/Schwarz TPMS, scaffolds, Brinkman & Knudsen transport | [`index/porous-stokes-knudsen.md`](index/porous-stokes-knudsen.md) |
@@ -32,7 +32,7 @@
 ## 二、各方向中文入门导读
 
 <!-- AUTO-STARTERS:START -->
-- **扩散、晶界、Arrhenius、微结构 CT 与深度反演**（[查看全部 307 项](index/diffusion-microstructure-inverse.md)）
+- **扩散、晶界、Arrhenius、微结构 CT 与深度反演**（[查看全部 308 项](index/diffusion-microstructure-inverse.md)）
   - [`arrhenius-isotropic-high-contrast-sharp`](studies/arrhenius-isotropic-high-contrast-sharp/README.md)：固定锚点电导率下，高反差各向同性陶瓷表观 Arrhenius 激活能的精确不可辨识界。
   - [`ct-thermal-step-unknown-interface-offset`](studies/ct-thermal-step-unknown-interface-offset/README.md)：在平直界面完全传热、温度阶跃非零的理想模型中，已知界面法向及各测点分属哪一侧。在同一已知时刻，一侧测 4 点，另一侧测 2 点，即可确定界面沿法向的位置。
   - [`grain-boundary-junction-continuum-certificates`](studies/grain-boundary-junction-continuum-certificates/README.md)：给出晶界三叉结体相-对数交叉效应的严格连续介质计算证书。

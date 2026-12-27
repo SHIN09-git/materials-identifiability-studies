@@ -1,0 +1,10 @@
+input contrasts 1/4 1/9 1/25 target 1/49
+degree 1, fraction 1/3, no-data bounds 1/17 to 33/49
+radius ratio 1/27 absolute radius 256/22491 reports 65/96 193/345 81/185
+conditional interval 7979/22491 to 1213/3213
+degree 2, fraction 1/3, no-data bounds 41/441 to 17/33
+radius ratio 221/8019 absolute radius 226304/38900169 reports 245/384 473/945 147/395
+conditional interval 11601721/38900169 to 1722047/5557167
+degree 1, half fraction, anchored share 47/96 to 49/96
+degree 2, half fraction, anchored share 19579/39600 to 20021/39600
+exact checks passed
