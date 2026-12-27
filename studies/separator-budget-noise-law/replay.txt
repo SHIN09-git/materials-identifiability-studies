@@ -1,0 +1,5 @@
+eps=1e-3: m_3/eps < 126307/100000 < sqrt(2), so at most 3 readings are sufficient for exact optimality
+eps=1e-4: m_4/eps < 108366/100000 < sqrt(2), so at most 4 readings are sufficient for exact optimality
+eps=1e-5: m_5/eps < 92974/100000 < sqrt(2), so at most 5 readings are sufficient for exact optimality
+eps=1e-6: m_6/eps < 79768/100000 < sqrt(2), so at most 6 readings are sufficient for exact optimality
+positive minors on example matrix: 125, Cayley slope checks passed

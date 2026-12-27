@@ -2,17 +2,17 @@
   "schema_version": "1.0",
   "hub_repo": "SHIN09-git/materials-identifiability-studies",
   "counts": {
-    "total_studies": 761,
+    "total_studies": 762,
     "initial_migrated_studies": 755,
     "source_branches": 94,
     "leaf_research_lines": 62,
-    "with_python": 757,
+    "with_python": 758,
     "with_cpp": 1,
     "with_lean4": 1,
     "by_subfield": {
       "diffusion-microstructure-inverse": 307,
       "mechanics-metamaterials-fracture": 147,
-      "electrochemistry-batteries": 111,
+      "electrochemistry-batteries": 112,
       "porous-stokes-knudsen": 98,
       "thermal-phonon-thermoelectric": 98
     }
@@ -36,7 +36,7 @@
       "id": "electrochemistry-batteries",
       "title_en": "Electrochemistry, Batteries, Impedance & Separators",
       "title_zh": "电池、电化学阻抗（MIEC/PITT/DVA/DRT）与隔膜/电解液",
-      "count": 111,
+      "count": 112,
       "index_path": "index/electrochemistry-batteries.md"
     },
     {
@@ -13919,6 +13919,27 @@
       ],
       "source_commit": "f6f250c47d9d620a1c54817cd3fa098ef5000218",
       "tree_sha": "d03d3d91506326bd8cd01350906225f36e96b614"
+    },
+    {
+      "id": "mis-separator-budget-noise-law",
+      "slug": "separator-budget-noise-law",
+      "path": "studies/separator-budget-noise-law",
+      "title": "The joint reading and noise law for separator extrapolation",
+      "title_en": "The joint reading and noise law for separator extrapolation",
+      "title_zh": "隔膜外推的测量预算、读数误差与有限最优方案",
+      "subfield": "electrochemistry-batteries",
+      "date": "2026-12-28",
+      "artifacts": [
+        "python"
+      ],
+      "promoted": false,
+      "summary_en": "A unique finite affine rule attains the continuum limit. The exact count grows as log(1/epsilon)/kappa up to a bounded additive error, even allowing adaptive designs.",
+      "summary_zh": "连续测量的最优误差可由有限次固定测量达到。证明四档误差下的精确次数，给出任意测量预算下的误差量级及自适应下界。",
+      "source_repo": null,
+      "primary_branch": null,
+      "leaf_branches": [],
+      "source_commit": null,
+      "tree_sha": null
     },
     {
       "id": "mis-separator-column-blocker-upper",

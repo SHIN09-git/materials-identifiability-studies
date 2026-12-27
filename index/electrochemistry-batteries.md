@@ -1,4 +1,4 @@
-# Electrochemistry, Batteries, Impedance & Separators (111 studies)
+# Electrochemistry, Batteries, Impedance & Separators (112 studies)
 
 电池、电化学阻抗（MIEC/PITT/DVA/DRT）与隔膜/电解液 · [Hub Home (EN)](../README.md) · [中文总览](../README.zh.md) · [Branch Lineage](research-lines.md)
 
@@ -14,6 +14,7 @@
 | :--- | :--- | :--- | :--- | :--- |
 | [`separator-noisy-continuous-optimum`](../studies/separator-noisy-continuous-optimum/README.md) | Sharp reading counts for noisy affine separator extrapolation at four error caps | Python | `added` | 2026-12-28 |
 | [`separator-exact-adaptive-thickness`](../studies/separator-exact-adaptive-thickness/README.md) | Exact fixed and adaptive thickness-query limits for affine separators | Python | `added` | 2026-12-28 |
+| [`separator-budget-noise-law`](../studies/separator-budget-noise-law/README.md) | The joint reading and noise law for separator extrapolation | Python | `added` | 2026-12-28 |
 | [`pitt-seven-reading-association`](../studies/pitt-seven-reading-association/README.md) | Seven controlled PITT readings nearly attain an all-time minimax limit | Python | `added` | 2026-12-28 |
 | [`pitt-joint-finite-sampling`](../studies/pitt-joint-finite-sampling/README.md) | Sharp time-sample and noise limits for joint PITT heterogeneity | Python | `added` | 2026-12-28 |
 | [`drt-noise-optimal-spacing`](../studies/drt-noise-optimal-spacing/README.md) | Noise-optimal two-frequency impedance spacing and a finite-error global enclosure | Python | `added` | 2026-12-28 |

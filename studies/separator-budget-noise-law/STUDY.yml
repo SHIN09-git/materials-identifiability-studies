@@ -1,0 +1,6 @@
+subfield: "electrochemistry-batteries"
+date: "2026-12-28"
+title_en: "The joint reading and noise law for separator extrapolation"
+title_zh: "隔膜外推的测量预算、读数误差与有限最优方案"
+summary_en: "A unique finite affine rule attains the continuum limit. The exact count grows as log(1/epsilon)/kappa up to a bounded additive error, even allowing adaptive designs."
+summary_zh: "连续测量的最优误差可由有限次固定测量达到。证明四档误差下的精确次数，给出任意测量预算下的误差量级及自适应下界。"
