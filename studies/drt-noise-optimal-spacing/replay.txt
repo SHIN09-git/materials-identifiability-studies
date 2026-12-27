@@ -1,0 +1,7 @@
+band +1 upper check (leaves, max depth) (47, 24)
+band -1 upper check (leaves, max depth) (23, 22)
+candidate upper bound < 0.08420162576491 including noise
+noiseless exclusions leave 14/5 < L < 4 and 0 < d < 6/5
+d in [0, 1/10] (leaves, max depth) weights (1, 0), bounds (1, 0)
+d in [1/10, 6/5] (leaves, max depth) weights (1, 0), bounds (56, 36)
+global lower bound > 0.08420162576490 for every pair

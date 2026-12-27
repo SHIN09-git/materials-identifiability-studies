@@ -2,17 +2,17 @@
   "schema_version": "1.0",
   "hub_repo": "SHIN09-git/materials-identifiability-studies",
   "counts": {
-    "total_studies": 756,
+    "total_studies": 757,
     "initial_migrated_studies": 755,
     "source_branches": 94,
     "leaf_research_lines": 62,
-    "with_python": 752,
+    "with_python": 753,
     "with_cpp": 1,
     "with_lean4": 1,
     "by_subfield": {
       "diffusion-microstructure-inverse": 307,
       "mechanics-metamaterials-fracture": 147,
-      "electrochemistry-batteries": 106,
+      "electrochemistry-batteries": 107,
       "porous-stokes-knudsen": 98,
       "thermal-phonon-thermoelectric": 98
     }
@@ -36,7 +36,7 @@
       "id": "electrochemistry-batteries",
       "title_en": "Electrochemistry, Batteries, Impedance & Separators",
       "title_zh": "电池、电化学阻抗（MIEC/PITT/DVA/DRT）与隔膜/电解液",
-      "count": 106,
+      "count": 107,
       "index_path": "index/electrochemistry-batteries.md"
     },
     {
@@ -6051,6 +6051,27 @@
       "promoted": false,
       "summary_en": "Two alternating certificates bound every fixed pair, with an unattained sharp width of 0.08040294127 times the total resistance.",
       "summary_zh": "正 Debye 谱有四倍时间间隔时，两个无噪声复阻抗读数留下的最坏区间宽度下确界为总极化电阻的 8.0403%。",
+      "source_repo": null,
+      "primary_branch": null,
+      "leaf_branches": [],
+      "source_commit": null,
+      "tree_sha": null
+    },
+    {
+      "id": "mis-drt-noise-optimal-spacing",
+      "slug": "drt-noise-optimal-spacing",
+      "path": "studies/drt-noise-optimal-spacing",
+      "title": "Noise-optimal two-frequency impedance spacing and a finite-error global enclosure",
+      "title_en": "Noise-optimal two-frequency impedance spacing and a finite-error global enclosure",
+      "title_zh": "有界误差下双频阻抗的最优间距与全局区间",
+      "subfield": "electrochemistry-batteries",
+      "date": "2026-12-28",
+      "artifacts": [
+        "python"
+      ],
+      "promoted": false,
+      "summary_en": "A cube-root spacing law and a rational enclosure of the best worst-case band width at normalized noise 0.0001.",
+      "summary_zh": "在四倍弛豫时间空档下，双频间距按误差的立方根缩小。分量误差为万分之一时，全局最优宽度约为 8.42016%。",
       "source_repo": null,
       "primary_branch": null,
       "leaf_branches": [],
