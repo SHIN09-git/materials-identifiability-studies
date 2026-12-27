@@ -1,0 +1,6 @@
+subfield: "electrochemistry-batteries"
+date: "2026-12-28"
+title_en: "Seven controlled PITT readings nearly attain an all-time minimax limit"
+title_zh: "七次受控 PITT 读数逼近全时域最优误差"
+summary_en: "A seven-reading affine rule and an eleven-atom witness enclose a worst-case score error within 0.0000001."
+summary_zh: "在指定时间先验与万分之一读数误差下，七次采样对扩散与反应延迟关联指标的最坏绝对误差距全时域极限不足千万分之一。"

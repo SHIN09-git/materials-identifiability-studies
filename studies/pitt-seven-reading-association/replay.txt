@@ -1,0 +1,9 @@
+seven reads, error < 0.0595402 including noise, boxes/depth (3448, 12)
+signed witness, objective > 0.0595401 after scaling; both time tails covered
+log2 time [-5, -1] witness bound passed, boxes/depth (103, 4)
+log2 time [-1, 3] witness bound passed, boxes/depth (3187, 15)
+log2 time [3, 7] witness bound passed, boxes/depth (1459, 15)
+log2 time [-17, -13] witness bound passed, boxes/depth (1, 0)
+log2 time [-13, -9] witness bound passed, boxes/depth (1, 0)
+log2 time [-9, -5] witness bound passed, boxes/depth (16, 2)
+all times and controls covered; minimax error > 0.0595401

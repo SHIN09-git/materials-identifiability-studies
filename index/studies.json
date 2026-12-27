@@ -2,17 +2,17 @@
   "schema_version": "1.0",
   "hub_repo": "SHIN09-git/materials-identifiability-studies",
   "counts": {
-    "total_studies": 758,
+    "total_studies": 759,
     "initial_migrated_studies": 755,
     "source_branches": 94,
     "leaf_research_lines": 62,
-    "with_python": 754,
+    "with_python": 755,
     "with_cpp": 1,
     "with_lean4": 1,
     "by_subfield": {
       "diffusion-microstructure-inverse": 307,
       "mechanics-metamaterials-fracture": 147,
-      "electrochemistry-batteries": 108,
+      "electrochemistry-batteries": 109,
       "porous-stokes-knudsen": 98,
       "thermal-phonon-thermoelectric": 98
     }
@@ -36,7 +36,7 @@
       "id": "electrochemistry-batteries",
       "title_en": "Electrochemistry, Batteries, Impedance & Separators",
       "title_zh": "电池、电化学阻抗（MIEC/PITT/DVA/DRT）与隔膜/电解液",
-      "count": 108,
+      "count": 109,
       "index_path": "index/electrochemistry-batteries.md"
     },
     {
@@ -13047,6 +13047,27 @@
       ],
       "source_commit": "d7ce40149ffc1d549a5922ac02ea38fc4adfa6cb",
       "tree_sha": "7ae0a73bbd88945483a20a923922ca11366d8582"
+    },
+    {
+      "id": "mis-pitt-seven-reading-association",
+      "slug": "pitt-seven-reading-association",
+      "path": "studies/pitt-seven-reading-association",
+      "title": "Seven controlled PITT readings nearly attain an all-time minimax limit",
+      "title_en": "Seven controlled PITT readings nearly attain an all-time minimax limit",
+      "title_zh": "七次受控 PITT 读数逼近全时域最优误差",
+      "subfield": "electrochemistry-batteries",
+      "date": "2026-12-28",
+      "artifacts": [
+        "python"
+      ],
+      "promoted": false,
+      "summary_en": "A seven-reading affine rule and an eleven-atom witness enclose a worst-case score error within 0.0000001.",
+      "summary_zh": "在指定时间先验与万分之一读数误差下，七次采样对扩散与反应延迟关联指标的最坏绝对误差距全时域极限不足千万分之一。",
+      "source_repo": null,
+      "primary_branch": null,
+      "leaf_branches": [],
+      "source_commit": null,
+      "tree_sha": null
     },
     {
       "id": "mis-pitt-shape-independent-robin-calibration",

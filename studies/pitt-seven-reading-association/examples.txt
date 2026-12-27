@@ -1,0 +1,4 @@
+score +1, forecast 0.9968740, noise +1 gives 1.0000000, noise -1 gives 0.9522320
+score +0, forecast -0.0038597, noise +1 gives 0.0407823, noise -1 gives -0.0485017
+score -1, forecast -1.0000000, noise +1 gives -0.9599515, noise -1 gives -1.0000000
+with both log-setting errors <= 1e-6 the absolute error remains below 0.06
