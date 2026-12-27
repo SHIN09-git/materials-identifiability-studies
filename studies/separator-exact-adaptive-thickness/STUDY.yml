@@ -1,0 +1,6 @@
+subfield: "electrochemistry-batteries"
+date: "2026-12-28"
+title_en: "Exact fixed and adaptive thickness-query limits for affine separators"
+title_zh: "隔膜仿射压缩的精确多厚度预测界与自适应测量极限"
+summary_en: "A product formula for arbitrary thickness readings with exact finite-pore witnesses and sharp single-target adaptive cost."
+summary_zh: "任意精确厚度读数的最坏导电率差有显式乘积公式。预测区间外一点时，自适应测量不能改善最坏误差下确界。"

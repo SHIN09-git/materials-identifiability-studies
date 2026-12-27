@@ -2,17 +2,17 @@
   "schema_version": "1.0",
   "hub_repo": "SHIN09-git/materials-identifiability-studies",
   "counts": {
-    "total_studies": 759,
+    "total_studies": 760,
     "initial_migrated_studies": 755,
     "source_branches": 94,
     "leaf_research_lines": 62,
-    "with_python": 755,
+    "with_python": 756,
     "with_cpp": 1,
     "with_lean4": 1,
     "by_subfield": {
       "diffusion-microstructure-inverse": 307,
       "mechanics-metamaterials-fracture": 147,
-      "electrochemistry-batteries": 109,
+      "electrochemistry-batteries": 110,
       "porous-stokes-knudsen": 98,
       "thermal-phonon-thermoelectric": 98
     }
@@ -36,7 +36,7 @@
       "id": "electrochemistry-batteries",
       "title_en": "Electrochemistry, Batteries, Impedance & Separators",
       "title_zh": "电池、电化学阻抗（MIEC/PITT/DVA/DRT）与隔膜/电解液",
-      "count": 109,
+      "count": 110,
       "index_path": "index/electrochemistry-batteries.md"
     },
     {
@@ -13942,6 +13942,27 @@
       ],
       "source_commit": "eafd6ee1c1d420909f6fc064ef21f73a00f5e525",
       "tree_sha": "46eaf1e5601a936653c45c810858f9437482015f"
+    },
+    {
+      "id": "mis-separator-exact-adaptive-thickness",
+      "slug": "separator-exact-adaptive-thickness",
+      "path": "studies/separator-exact-adaptive-thickness",
+      "title": "Exact fixed and adaptive thickness-query limits for affine separators",
+      "title_en": "Exact fixed and adaptive thickness-query limits for affine separators",
+      "title_zh": "隔膜仿射压缩的精确多厚度预测界与自适应测量极限",
+      "subfield": "electrochemistry-batteries",
+      "date": "2026-12-28",
+      "artifacts": [
+        "python"
+      ],
+      "promoted": false,
+      "summary_en": "A product formula for arbitrary thickness readings with exact finite-pore witnesses and sharp single-target adaptive cost.",
+      "summary_zh": "任意精确厚度读数的最坏导电率差有显式乘积公式。预测区间外一点时，自适应测量不能改善最坏误差下确界。",
+      "source_repo": null,
+      "primary_branch": null,
+      "leaf_branches": [],
+      "source_commit": null,
+      "tree_sha": null
     },
     {
       "id": "mis-separator-porosity-two-reading-sharp",

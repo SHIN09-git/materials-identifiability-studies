@@ -1,0 +1,2 @@
+residual identity, common transcript and signed target gap for n=1..12
+rational positive tilts, readings 2/3 and 4/5 exactly, 0.199999999 < gap < 1/5

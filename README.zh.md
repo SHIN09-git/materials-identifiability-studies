@@ -5,7 +5,7 @@
 本仓库是 `SHIN09-git` 的 **L2 专题合集仓（Research Hub）**，将原本分散在未合并研究分支中的材料微结构、输运、电化学、力学与热/声子反演专题**无损汇总到 `main` 分支的 `studies/` 目录**，并持续接收后续新增专题，使所有专题可被直接浏览、检索、引用与自动纳入个人主页总目录。
 
 <!-- AUTO-SUMMARY:START -->
-> 当前收录：**759** 项专题（首批溯源 **755** 项 / **94** 条源分支） · 含 Python 复算 **755** 项 · C++ **1** 项 · Lean 4 **1** 项
+> 当前收录：**760** 项专题（首批溯源 **755** 项 / **94** 条源分支） · 含 Python 复算 **756** 项 · C++ **1** 项 · Lean 4 **1** 项
 <!-- AUTO-SUMMARY:END -->
 
 > **首批归档与无损溯源说明（2026-12-24）**：首批迁移自 94 条源分支的 755 个专题目录均**逐字节原样复制**（`studies/<slug>/` 保持原有平级结构，完整保留 493 篇专题文档之间的 `../<sibling>/README.md` 内部互链），未改动或删除源仓库的任何分支。每项首批迁移研究的原始仓库、分支、引入 Commit SHA 与 Git Tree SHA 均记录在 [`data/provenance.json`](data/provenance.json)；当前全量索引见 [`index/studies.json`](index/studies.json)。所有专题均为公开研究记录与计算/形式化检查，尚未经过期刊同行评审。
@@ -19,7 +19,7 @@
 | :--- | :---: | :--- | :--- |
 | **扩散、晶界、Arrhenius、微结构 CT 与深度反演** | **307** | Diffusion, grain boundaries, Arrhenius kinetics, CT interfaces, texture/Winterbottom & depth inversion | [`index/diffusion-microstructure-inverse.md`](index/diffusion-microstructure-inverse.md) |
 | **力学超材料（拉胀/五模）、断裂、压痕与粘弹性** | **147** | Auxetics, pentamodes, elastic-conductivity tradeoffs, fracture/cracks, indentation, flexoelectricity & viscoelasticity | [`index/mechanics-metamaterials-fracture.md`](index/mechanics-metamaterials-fracture.md) |
-| **电池、电化学阻抗（MIEC/PITT/DVA/DRT）与隔膜/电解液** | **109** | MIEC impedance, PITT/DVA, cycling pressure, separators, electrolytes, microkinetics & DRT bands | [`index/electrochemistry-batteries.md`](index/electrochemistry-batteries.md) |
+| **电池、电化学阻抗（MIEC/PITT/DVA/DRT）与隔膜/电解液** | **110** | MIEC impedance, PITT/DVA, cycling pressure, separators, electrolytes, microkinetics & DRT bands | [`index/electrochemistry-batteries.md`](index/electrochemistry-batteries.md) |
 | **多孔介质、Stokes 渗透率、TPMS 与 Knudsen 气体输运** | **98** | Periodic Stokes permeability, Gyroid/Schwarz TPMS, scaffolds, Brinkman & Knudsen transport | [`index/porous-stokes-knudsen.md`](index/porous-stokes-knudsen.md) |
 | **热输运、声子平均自由程、热电与谱反演** | **98** | Thermal waves/phase, phonon MFP, thermoelectric Seebeck reversal, thermal desorption & Matsubara continuation | [`index/thermal-phonon-thermoelectric.md`](index/thermal-phonon-thermoelectric.md) |
 <!-- AUTO-SUBFIELDS:END -->
@@ -40,7 +40,7 @@
   - [`conductivity-matched-elastic-shear`](studies/conductivity-matched-elastic-shear/README.md)：即使电导率、固相体积与壁面积全部精确匹配，三维弹性剪切模量仍可显著分离。
   - [`auxetic-six-spatial-readings`](studies/auxetic-six-spatial-readings/README.md)：在三维均匀线弹性模型中，按指定的 6 组方向测量同一样品的泊松比，每组的加载方向与横向测量方向垂直。若每个读数都不超过 −1 + δ，且正数 δ 足够小，则所有方向的泊松比都接近 −1。
   - [`auxetic-five-mixed-loads`](studies/auxetic-five-mixed-loads/README.md)：用 5 组混合应力加载认证三维拉胀的精确权衡代价（误差阶损失平方根）。
-- **电池、电化学阻抗（MIEC/PITT/DVA/DRT）与隔膜/电解液**（[查看全部 109 项](index/electrochemistry-batteries.md)）
+- **电池、电化学阻抗（MIEC/PITT/DVA/DRT）与隔膜/电解液**（[查看全部 110 项](index/electrochemistry-batteries.md)）
   - [`pitt-polydisperse-identifiability`](studies/pitt-polydisperse-identifiability/README.md)：球形颗粒粒径分布变化时，PITT 瞬态电流究竟能唯一确定哪些参数。
   - [`pitt-published-graphite-size-replay`](studies/pitt-published-graphite-size-replay/README.md)：将公开的石墨粒径分布代入理想球形扩散模型，模拟 PITT 响应。用单一粒径拟合同一条模拟曲线时，早期估得的扩散系数约为长时间尾段估值的 11.81 倍。
   - [`drt-band-identifiability`](studies/drt-band-identifiability/README.md)：弛豫时间低于指定阈值的部分贡献了多少极化电阻？在总极化电阻已知、弛豫谱非负的条件下，研究有限个频率的阻抗测量能将这一占比限定在多窄的范围内。
